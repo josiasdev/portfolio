@@ -15,6 +15,62 @@ const Certifications = () => {
 
   const certifications: Certification[] = [
     {
+      title: t('certifications.onb.title'),
+      issuer: "Observatório Nacional de Blockchain",
+      date: "2026",
+      url: "https://certify.one/c/npkRmN?ref=linkedin-profile",
+      badge: "Integrante da Comunidade de Especialistas em Blockchain"
+    },
+    {
+      title: t('certifications.sbs.title'),
+      issuer: "Sociedade Brasileira de Computação - SBC", 
+      date: "2026",
+      url: "https://drive.google.com/file/d/1duW2kXowx1MWUByQv1P8p5YA2qGWVvGz/view",
+      badge: "Pós-Graduação em Computação"
+    },
+    {
+      title: t('certifications.universidade-smartcontracts.title'),
+      issuer: "Universidade de Brasilia", 
+      date: "2026",
+      url: "https://drive.google.com/file/d/1Ue83g8fFsRYHBHk5XfCivr7ZXX6tHFZc/view?usp=sharing",
+      badge: "Web3, Blockchain & Smart Contracts"
+    },
+    {
+      title: t('certifications.nvidia-fundamentals.title'),
+      issuer: "NVIDIA Deep Learning Institute",
+      date: "2026",
+      url: "https://learn.nvidia.com/certificates?id=kHhttvxnR2u8UnUzCFbzKw",
+      badge: "NVIDIA Deep Learning Institute"
+    },
+    {
+      title: t('certifications.unicef-blockchain.title'),
+      issuer: "UNICEF Brasil",
+      date: "2026",
+      url: "https://drive.google.com/file/d/12Jsi1CQ_9HJdJ2W_W7tHiXGLJNn6kdnt/view",
+      badge: "Web3 & Blockchain"
+    },
+    {
+      title: t('certifications.irede-smartcontracts.title'),
+      issuer: "iRede",
+      date: "2026",
+      url: "https://drive.google.com/file/d/1HkRf_xvX0kL_qKpt9y8T5FB3aoblIeyN/view",
+      badge: "Web3 & Blockchain"
+    },
+    {
+      title: t('certifications.irede-metaverso.title'),
+      issuer: "iRede",
+      date: "2026",
+      url: "https://drive.google.com/file/d/1dMVQMrluLOtf0eeYTvOJfX5FhHgIMCkL/view",
+      badge: "Web3 & Metaverso"
+    },
+     {
+      title: t('certifications.irede-hackweb.title'),
+      issuer: "iRede",
+      date: "2026",
+      url: "https://drive.google.com/file/d/1PEr3zVDRrtZhVz7VQHWiGXVZrJSHrLKn/view",
+      badge: "Web3 & Blockchain"
+    },
+    {
       title: t('certifications.irede.title'),
       issuer: "iRede",
       date: "2026",

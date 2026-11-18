@@ -147,30 +147,6 @@ const Hero = () => {
             className="h-7 rounded"
           />
         </a>
-
-        {/* Badge — Observatório Nacional de Blockchain */}
-        <TooltipProvider>
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <a
-                href="https://certify.one/c/npkRmN?t=53N4hrdJ5K"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group transition-opacity hover:opacity-90"
-              >
-                <img
-                  src="/badge-onb.png"
-                  alt="Integrante da Comunidade de Especialistas em Blockchain — Observatório Nacional de Blockchain"
-                  className="h-14 w-14 rounded-full object-cover border-2 border-primary/30 group-hover:border-primary/60 transition-colors shadow-sm"
-                />
-              </a>
-            </TooltipTrigger>
-            <TooltipContent side="bottom" className="text-xs font-mono max-w-56 text-center">
-              <p className="font-semibold leading-snug">Integrante da Comunidade de Especialistas em Blockchain</p>
-              <p className="text-muted-foreground mt-0.5">Observatório Nacional de Blockchain Nov/2026</p>
-            </TooltipContent>
-          </Tooltip>
-        </TooltipProvider>
       </div>
     </div>
   );

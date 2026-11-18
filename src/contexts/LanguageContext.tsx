@@ -245,6 +245,19 @@ const translations = {
     'certifications.alura.title': 'Back-End Dev Immersion',
     'certifications.utah.title': 'STRONGER 8.0 - Linux LPI Battalion - 010-160',
 
+    'certifications.irede-hackweb.title': 'HackWeb - Hackathon Web3',
+    'certifications.irede-metaverso.title': 'Advanced Training in the Metaverse',
+    'certifications.irede-smartcontracts.title': 'Advanced Training in Smart Contracts',
+    'certifications.unicef-blockchain.title': 'UNICEF Youth Challenge Blockchain 2026',
+    'certifications.nvidia-fundamentals.title': 'Fundamentals of Deep Learning',
+    'certifications.universidade-smartcontracts.title': 'Extension Program in Smart Contract Programming',
+
+    'certifications.sbs.title': 'National Examination for Admission to Graduate Studies in Computing (POSCOMP 2026)',
+    'certifications.onb.title': 'Member of the Blockchain Experts Community',
+
+
+    
+
     // Languages Section
     'languages.badge': 'Global Communication',
     'languages.title': 'Languages & Proficiencies',
@@ -519,6 +532,17 @@ const translations = {
     'certifications.web3edu.issuer': 'Instituto Web3EduBrasil',
     'certifications.alura.title': 'Imersão Dev Back-End',
     'certifications.utah.title': 'STRONGER 8.0 - Batalhão Linux LPI - 010-160',
+
+    'certifications.irede-hackweb.title': 'HackWeb - Hackathon Web3',
+    'certifications.irede-metaverso.title': 'Capacitação Avançada em Metaverso',
+    'certifications.irede-smartcontracts.title': 'Capacitação Avançada em SmartContracts',
+    'certifications.unicef-blockchain.title': 'UNICEF Youth Challenge Blockchain 2026',
+    'certifications.nvidia-fundamentals.title': 'Fundamentals of Deep Learning',
+    'certifications.universidade-smartcontracts.title': 'Extensão em Programação de Smart Contracts',
+
+    'certifications.sbs.title': 'Exame Nacional para Ingresso na Pós-Graduação em Computação (POSCOMP 2026)',
+    'certifications.onb.title': 'Integrante da Comunidade de Especialistas em Blockchain',
+
     'education.languages': 'Idiomas',
     'education.portuguese': 'Português',
     'education.english': 'Inglês',
@@ -797,6 +821,19 @@ const translations = {
     'certifications.web3edu.issuer': 'Instituto Web3EduBrasil',
     'certifications.alura.title': 'Inmersión Dev Back-End',
     'certifications.utah.title': 'STRONGER 8.0 - Batallón Linux LPI - 010-160',
+
+
+    'certifications.irede-hackweb.title': 'HackWeb - Hackathon Web3',
+    'certifications.irede-metaverso.title': 'Capacitación avanzada en metaverso',
+    'certifications.irede-smartcontracts.title': 'Capacitación avanzada en contratos inteligentes',
+    'certifications.unicef-blockchain.title': 'UNICEF Youth Challenge Blockchain 2026',
+    'certifications.nvidia-fundamentals.title': 'Fundamentos del aprendizaje profundo',
+    'certifications.universidade-smartcontracts.title': 'Extensión en Programación de Smart Contracts',
+
+    'certifications.sbs.title': 'Examen Nacional para el Ingreso al Posgrado en Computación (POSCOMP 2026)',
+    'certifications.onb.title': 'Integrante de la Comunidad de Especialistas en Blockchain',
+
+
     'education.languages': 'Idiomas',
     'education.portuguese': 'Portugués',
     'education.english': 'Inglés',
