@@ -74,7 +74,7 @@ const translations = {
 
     'experience.irede.role': 'Web 3.0 Resident Developer',
     'experience.irede.company': 'iRede',
-    'experience.irede.period': 'July 2026 - Present',
+    'experience.irede.period': 'July 2026 - Present · Part-time · Remote',
     'experience.irede.desc1': 'Designed and implemented secure smart contracts in Solidity (EVM compatible), developing tokens in ERC-20, ERC-721, and ERC-1155 standards for real-world traceability scenarios.',
     'experience.irede.desc2': 'Structured on-chain and off-chain integrations using oracles and external APIs, ensuring data integrity in communication with decentralized applications.',
     'experience.irede.desc3': 'Selected in the National Top 8 (among 70 vacancies) to integrate this innovation hub, working directly on cryptography and decentralized network architecture challenges.',
@@ -82,7 +82,7 @@ const translations = {
 
     'experience.ideedutec.role': 'Full Stack Developer (Internship)',
     'experience.ideedutec.company': 'iDEEDUTEC',
-    'experience.ideedutec.period': 'April 2026 - July 2026',
+    'experience.ideedutec.period': 'April 2026 - July 2026 · Internship · Remote',
     'experience.ideedutec.desc1': 'Remodeled API contracts and data architecture using PostgreSQL and Prisma ORM, optimizing queries and ensuring transactional consistency in the backend.',
     'experience.ideedutec.desc2': 'Led the refactoring of critical application routes, migrating complex processing logic to the server-side (Nest.js), drastically reducing API latency.',
     'experience.ideedutec.desc3': 'Implemented containerized development workflows with Docker, standardizing environments and reducing integration failures in the CI/CD cycle.',
@@ -90,7 +90,7 @@ const translations = {
 
     'experience.monitor.role': 'Software Development Monitor for Mobile Devices (PID)',
     'experience.monitor.company': 'Federal University of Ceará (UFC)',
-    'experience.monitor.period': 'March 2026 - June 2026',
+    'experience.monitor.period': 'March 2026 - June 2026 · Part-time · On-site',
     'experience.monitor.desc1': 'Scholarship teaching assistant in the Teaching Initiation Program (PID) for the Mobile Software Development course (QXD0276), totaling 204 hours of activities under faculty supervision.',
     'experience.monitor.desc2': 'Technical support for undergraduate students in Mobile application development, applying software architecture best practices, SOLID principles, and code organization.',
     'experience.monitor.desc3': 'Conducted code reviews and debugging support, reinforcing code quality, readability, and maintainability, while promoting Git/GitHub version control best practices and developing teaching materials and practical workshops.',
@@ -98,7 +98,7 @@ const translations = {
 
     'experience.brazil.role': 'Junior Front-End Developer',
     'experience.brazil.company': 'Brasil Cursinhos',
-    'experience.brazil.period': 'February 2025 - February 2026',
+    'experience.brazil.period': 'February 2025 - February 2026 · Part-time · Remote',
     'experience.brazil.desc1': 'Implemented reusable components with React and TypeScript, with structured consumption of RESTful APIs, direct practice with API contracts, error handling, and client-server integration.',
     'experience.brazil.desc2': 'Developed interfaces focused on UX and loading performance.',
     'experience.brazil.desc3': 'Collaborated in defining technical solutions for platform scalability, including discussions on data structures and endpoint organization.',
@@ -106,14 +106,14 @@ const translations = {
 
     'experience.switchpay.role': 'Junior Full Stack Developer',
     'experience.switchpay.company': 'SwitchPay',
-    'experience.switchpay.period': 'October 2025 - December 2025',
+    'experience.switchpay.period': 'October 2025 - December 2025 · Part-time · Remote',
     'experience.switchpay.desc1': 'Developed and integrated RESTful APIs to support high-criticality financial dashboards, ensuring millimeter precision in sensitive data traffic.',
     'experience.switchpay.desc2': 'Worked on sustaining and evolving backend infrastructure, applying Clean Code principles and layered architecture for platform scalability.',
     'experience.switchpay.tech': 'Node.js, React.js, Express.js, MySQL, TypeORM, TypeScript, Docker, Java',
 
     'experience.lucrei.role': 'IT Intern',
     'experience.lucrei.company': 'Lucrei',
-    'experience.lucrei.period': 'September 2021 - December 2021',
+    'experience.lucrei.period': 'September 2021 - December 2021 · Internship · On-site',
     'experience.lucrei.desc1': 'Execution of rigorous manual testing in a production environment with structured documentation of non-conformities, initial QA baseline and detail orientation for technical rigor.',
     'experience.lucrei.desc2': 'Technical mentoring of students in programming logic and web tools.',
     'experience.lucrei.tech': 'QA, Manual Testing, Web Tools, Technical Mentoring',
@@ -366,7 +366,7 @@ const translations = {
 
     'experience.irede.role': 'Desenvolvedor Residente em Web 3.0',
     'experience.irede.company': 'iRede',
-    'experience.irede.period': 'Julho 2026 - Presente',
+    'experience.irede.period': 'Julho 2026 - Presente · Meio período · Remoto',
     'experience.irede.desc1': 'Projetei e implementei smart contracts seguros em Solidity (compatíveis com EVM), desenvolvendo tokens nos padrões ERC-20, ERC-721 e ERC-1155 para cenários reais de rastreabilidade.',
     'experience.irede.desc2': 'Estruturei integrações on-chain e off-chain utilizando oráculos e APIs externas, garantindo a integridade dos dados na comunicação com aplicações descentralizadas.',
     'experience.irede.desc3': 'Fui selecionado no Top 8 nacional (entre 70 vagas) para integrar este hub de inovação, atuando diretamente em desafios de criptografia e arquitetura de redes descentralizadas.',
@@ -374,7 +374,7 @@ const translations = {
 
     'experience.ideedutec.role': 'Desenvolvedor Full Stack (Estágio)',
     'experience.ideedutec.company': 'iDEEDUTEC',
-    'experience.ideedutec.period': 'Abril 2026 - Julho 2026',
+    'experience.ideedutec.period': 'Abril 2026 - Julho 2026 · Estágio · Remoto',
     'experience.ideedutec.desc1': 'Remodelei contratos de API e a arquitetura de dados utilizando PostgreSQL e Prisma ORM, otimizando queries e garantindo consistência transacional no backend.',
     'experience.ideedutec.desc2': 'Liderei a refatoração de rotas críticas da aplicação, migrando lógicas complexas de processamento para o server-side (Nest.js), reduzindo drasticamente a latência da API.',
     'experience.ideedutec.desc3': 'Implementei fluxos de desenvolvimento conteinerizados com Docker, padronizando os ambientes e reduzindo falhas de integração no ciclo de CI/CD.',
@@ -382,7 +382,7 @@ const translations = {
 
     'experience.monitor.role': 'Monitor de Desenvolvimento de Software para Dispositivos Móveis (PID)',
     'experience.monitor.company': 'Universidade Federal do Ceará (UFC)',
-    'experience.monitor.period': 'Março 2026 - Junho 2026',
+    'experience.monitor.period': 'Março 2026 - Junho 2026 · Meio período · Presencial',
     'experience.monitor.desc1': 'Atuação como monitor bolsista no Programa de Iniciação à Docência (PID) na disciplina de Desenvolvimento de Software para Dispositivos Móveis (QXD0276), totalizando 204 horas de atividades sob orientação docente.',
     'experience.monitor.desc2': 'Suporte técnico a alunos de graduação no desenvolvimento de aplicações Mobile, aplicando boas práticas de arquitetura de software, princípios SOLID e organização de código.',
     'experience.monitor.desc3': 'Realização de Code Reviews e apoio na depuração (debugging), reforçando qualidade de código, legibilidade e manutenibilidade, além de disseminar boas práticas de versionamento com Git e GitHub e elaborar materiais didáticos e oficinas práticas.',
@@ -390,7 +390,7 @@ const translations = {
 
     'experience.brazil.role': 'Desenvolvedor Front-End Júnior',
     'experience.brazil.company': 'Brasil Cursinhos',
-    'experience.brazil.period': 'Fevereiro 2025 - Fevereiro 2026',
+    'experience.brazil.period': 'Fevereiro 2025 - Fevereiro 2026 · Meio período · Remoto',
     'experience.brazil.desc1': 'Implementação de componentes reutilizáveis com React e TypeScript, com consumo estruturado de APIs RESTful - prática direta com contratos de API, tratamento de erros e integração cliente-servidor.',
     'experience.brazil.desc2': 'Desenvolvimento de interfaces com foco em UX e performance de carregamento.',
     'experience.brazil.desc3': 'Colaboração na definição de soluções técnicas para escalabilidade da plataforma, incluindo discussões sobre estrutura de dados e organização de endpoints.',
@@ -398,14 +398,14 @@ const translations = {
 
     'experience.switchpay.role': 'Desenvolvedor Full Stack Júnior',
     'experience.switchpay.company': 'SwitchPay',
-    'experience.switchpay.period': 'Outubro 2025 - Dezembro 2025',
+    'experience.switchpay.period': 'Outubro 2025 - Dezembro 2025 · Meio período · Remoto',
     'experience.switchpay.desc1': 'Desenvolvi e integrei APIs RESTful para dar suporte a dashboards financeiros de alta criticidade, garantindo precisão milimétrica no tráfego de dados sensíveis.',
     'experience.switchpay.desc2': 'Atuei na sustentação e evolução da infraestrutura backend, aplicando princípios de Clean Code e arquitetura em camadas para facilitar a escalabilidade da plataforma.',
     'experience.switchpay.tech': 'Node.js, React.js, Express.js, MySQL, TypeORM, TypeScript, Docker, Java',
 
     'experience.lucrei.role': 'Estagiário de TI',
     'experience.lucrei.company': 'Lucrei',
-    'experience.lucrei.period': 'Setembro 2021 - Dezembro 2021',
+    'experience.lucrei.period': 'Setembro 2021 - Dezembro 2021 · Estágio · Presencial',
     'experience.lucrei.desc1': 'Execução de testes manuais rigorosos em ambiente de produção, com documentação estruturada de inconformidades - base inicial em processos de QA e atenção a detalhes, relevante para qualquer área que exija rigor técnico (incluindo auditoria de contratos inteligentes).',
     'experience.lucrei.desc2': 'Mentoria técnica de alunos em lógica de programação e ferramentas web.',
     'experience.lucrei.tech': 'QA, Testes Manuais, Ferramentas Web, Mentoria Técnica',
@@ -656,7 +656,7 @@ const translations = {
 
     'experience.irede.role': 'Desarrollador Residente en Web 3.0',
     'experience.irede.company': 'iRede',
-    'experience.irede.period': 'Julio 2026 - Presente',
+    'experience.irede.period': 'Julio 2026 - Presente · Medio tiempo · Remoto',
     'experience.irede.desc1': 'Diseñé e implementé smart contracts seguros en Solidity (compatibles con EVM), desarrollando tokens en los estándares ERC-20, ERC-721 y ERC-1155 para escenarios reales de trazabilidad.',
     'experience.irede.desc2': 'Estructuré integraciones on-chain y off-chain utilizando oráculos y APIs externas, garantizando la integridad de los datos en la comunicación con aplicaciones descentralizadas.',
     'experience.irede.desc3': 'Seleccionado en el Top 8 nacional (entre 70 vacantes) para integrar este hub de innovación, trabajando directamente en desafíos de criptografía y arquitectura de redes descentralizadas.',
@@ -664,7 +664,7 @@ const translations = {
 
     'experience.ideedutec.role': 'Desarrollador Full Stack (Pasantía)',
     'experience.ideedutec.company': 'iDEEDUTEC',
-    'experience.ideedutec.period': 'Abril 2026 - Julio 2026',
+    'experience.ideedutec.period': 'Abril 2026 - Julio 2026 · Pasantía · Remoto',
     'experience.ideedutec.desc1': 'Remodelé contratos de API y la arquitectura de datos utilizando PostgreSQL y Prisma ORM, optimizando consultas y garantizando consistencia transaccional en el backend.',
     'experience.ideedutec.desc2': 'Lideré la refactorización de rutas críticas de la aplicación, migrando lógicas complejas de procesamiento al server-side (Nest.js), reduciendo drásticamente la latencia de la API.',
     'experience.ideedutec.desc3': 'Implementé flujos de desarrollo contenedorizados con Docker, estandarizando ambientes y reduciendo fallas de integración en el ciclo de CI/CD.',
@@ -672,7 +672,7 @@ const translations = {
 
     'experience.monitor.role': 'Monitor de Desarrollo de Software para Dispositivos Móviles (PID)',
     'experience.monitor.company': 'Universidad Federal de Ceará (UFC)',
-    'experience.monitor.period': 'Marzo 2026 - Junio 2026',
+    'experience.monitor.period': 'Marzo 2026 - Junio 2026 · Medio tiempo · Presencial',
     'experience.monitor.desc1': 'Actuación como monitor becario en el Programa de Iniciación a la Docencia (PID) en la asignatura de Desarrollo de Software para Dispositivos Móviles (QXD0276), totalizando 204 horas de actividades bajo orientación docente.',
     'experience.monitor.desc2': 'Soporte técnico a estudiantes de grado en el desarrollo de aplicaciones móviles, aplicando buenas prácticas de arquitectura de software, principios SOLID y organización de código.',
     'experience.monitor.desc3': 'Realización de code reviews y apoyo en depuración (debugging), reforzando calidad, legibilidad y mantenibilidad del código, además de difundir buenas prácticas de versionado con Git y GitHub y elaborar materiales didácticos y talleres prácticos.',
@@ -680,7 +680,7 @@ const translations = {
 
     'experience.brazil.role': 'Desarrollador Front-End Junior',
     'experience.brazil.company': 'Brasil Cursinhos',
-    'experience.brazil.period': 'Febrero 2025 - Febrero 2026',
+    'experience.brazil.period': 'Febrero 2025 - Febrero 2026 · Medio tiempo · Remoto',
     'experience.brazil.desc1': 'Implementación de componentes reutilizables con React y TypeScript, con consumo estructurado de APIs RESTful.',
     'experience.brazil.desc2': 'Desarrollo de interfaces con foco en UX y rendimiento de carga.',
     'experience.brazil.desc3': 'Colaboración en la definición de soluciones técnicas para escalabilidad de la plataforma.',
@@ -688,14 +688,14 @@ const translations = {
 
     'experience.switchpay.role': 'Desarrollador Full Stack Junior',
     'experience.switchpay.company': 'SwitchPay',
-    'experience.switchpay.period': 'Octubre 2025 - Diciembre 2025',
+    'experience.switchpay.period': 'Octubre 2025 - Diciembre 2025 · Medio tiempo · Remoto',
     'experience.switchpay.desc1': 'Desarrollé e integré APIs RESTful para dar soporte a tableros financieros de alta criticidad.',
     'experience.switchpay.desc2': 'Trabajé en la sustentación y evolución de la infraestructura backend, aplicando principios de Clean Code.',
     'experience.switchpay.tech': 'Node.js, React.js, Express.js, MySQL, TypeORM, TypeScript, Docker, Java',
 
     'experience.lucrei.role': 'Pasante de TI',
     'experience.lucrei.company': 'Lucrei',
-    'experience.lucrei.period': 'Septiembre 2021 - Diciembre 2021',
+    'experience.lucrei.period': 'Septiembre 2021 - Diciembre 2021 · Pasantía · Presencial',
     'experience.lucrei.desc1': 'Ejecución de pruebas manuales rigurosas en ambiente de producción con documentación estructurada de inconformidades.',
     'experience.lucrei.desc2': 'Mentoría técnica de estudiantes en lógica de programación y herramientas web.',
     'experience.lucrei.tech': 'QA, Pruebas Manuales, Herramientas Web, Mentoría Técnica',
