@@ -71,9 +71,11 @@ const Education = () => {
             </div>
           </div>
 
-          <p className="text-xs text-muted-foreground leading-relaxed">
-            {t('education.technical.shortDesc')}
-          </p>
+          {t('education.technical.shortDesc') !== 'education.technical.shortDesc' && t('education.technical.shortDesc') && (
+            <p className="text-xs text-muted-foreground leading-relaxed">
+              {t('education.technical.shortDesc')}
+            </p>
+          )}
         </div>
       </div>
     </section>
