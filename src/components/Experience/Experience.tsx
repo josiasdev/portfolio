@@ -104,7 +104,7 @@ const Experience = () => {
             <div className="sm:col-span-6 space-y-3">
               <h3 className="text-sm font-semibold text-foreground group-hover:text-primary transition-colors flex items-center gap-2">
                 <span>{exp.role}</span>
-                <span className="text-muted-foreground font-normal">·</span>
+                <span className="text-muted-foreground font-normal">|</span>
                 <span className="text-muted-foreground font-medium">{exp.company}</span>
               </h3>
 
