@@ -80,7 +80,7 @@ const translations = {
     'experience.irede.desc3': 'Selected in the National Top 8 (among 70 vacancies) to integrate this innovation hub, working directly on cryptography and decentralized network architecture challenges.',
     'experience.irede.tech': 'Solidity, EVM, Foundry, Ethereum, ERC-20, ERC-721, ERC-1155, Smart Contracts, Oracles, Web3, Metaverse',
 
-    'experience.ideedutec.role': 'Software Developer',
+    'experience.ideedutec.role': 'Full Stack Developer (Internship)',
     'experience.ideedutec.company': 'iDEEDUTEC',
     'experience.ideedutec.period': 'April 2026 - July 2026',
     'experience.ideedutec.desc1': 'Remodeled API contracts and data architecture using PostgreSQL and Prisma ORM, optimizing queries and ensuring transactional consistency in the backend.',
@@ -372,7 +372,7 @@ const translations = {
     'experience.irede.desc3': 'Fui selecionado no Top 8 nacional (entre 70 vagas) para integrar este hub de inovação, atuando diretamente em desafios de criptografia e arquitetura de redes descentralizadas.',
     'experience.irede.tech': 'Solidity, EVM, Foundry, Ethereum, ERC-20, ERC-721, ERC-1155, Smart Contracts, Oráculos, Web3, Metaverso',
 
-    'experience.ideedutec.role': 'Desenvolvedor de Software',
+    'experience.ideedutec.role': 'Desenvolvedor Full Stack (Estágio)',
     'experience.ideedutec.company': 'iDEEDUTEC',
     'experience.ideedutec.period': 'Abril 2026 - Julho 2026',
     'experience.ideedutec.desc1': 'Remodelei contratos de API e a arquitetura de dados utilizando PostgreSQL e Prisma ORM, otimizando queries e garantindo consistência transacional no backend.',
@@ -662,7 +662,7 @@ const translations = {
     'experience.irede.desc3': 'Seleccionado en el Top 8 nacional (entre 70 vacantes) para integrar este hub de innovación, trabajando directamente en desafíos de criptografía y arquitectura de redes descentralizadas.',
     'experience.irede.tech': 'Solidity, EVM, Foundry, Ethereum, ERC-20, ERC-721, ERC-1155, Smart Contracts, Oráculos, Web3, Metaverso',
 
-    'experience.ideedutec.role': 'Desarrollador de Software',
+    'experience.ideedutec.role': 'Desarrollador Full Stack (Pasantía)',
     'experience.ideedutec.company': 'iDEEDUTEC',
     'experience.ideedutec.period': 'Abril 2026 - Julio 2026',
     'experience.ideedutec.desc1': 'Remodelé contratos de API y la arquitectura de datos utilizando PostgreSQL y Prisma ORM, optimizando consultas y garantizando consistencia transaccional en el backend.',
