@@ -60,6 +60,7 @@ const translations = {
     
     // Skills
     'skills.title': 'Technical Skills',
+    'skills.ai': 'AI & LLMs',
     'skills.web3': 'Web3 & Blockchain',
     'skills.backend': 'Back-End',
     'skills.frontend': 'Front-End',
@@ -87,13 +88,13 @@ const translations = {
     'experience.ideedutec.desc3': 'Implemented containerized development workflows with Docker, standardizing environments and reducing integration failures in the CI/CD cycle.',
     'experience.ideedutec.tech': 'PostgreSQL, Prisma ORM, Nest.js, Docker, CI/CD, REST APIs, TypeScript',
 
-    'experience.monitor.role': 'Software Development Academic Monitor (Web & Mobile)',
+    'experience.monitor.role': 'Software Development Monitor for Mobile Devices (PID)',
     'experience.monitor.company': 'Federal University of Ceará (UFC)',
-    'experience.monitor.period': 'March 2026 - July 2026',
-    'experience.monitor.desc1': 'Technical support for undergraduate students in Full Stack and Mobile application development, including software architecture best practices, SOLID principles, and code organization.',
-    'experience.monitor.desc2': 'Conducted Code Reviews and debugging support, reinforcing code quality and maintainability: competencies applicable to any stack, including Java backend and smart contract development (where rigorous code review is critical).',
-    'experience.monitor.desc3': 'Disseminated version control best practices with Git/GitHub and collaborative workflows, as well as developing educational materials and technical workshops.',
-    'experience.monitor.tech': 'Java, SOLID, Code Review, Debugging, Git/GitHub, React, Node.js, Mobile',
+    'experience.monitor.period': 'March 2026 - June 2026',
+    'experience.monitor.desc1': 'Scholarship teaching assistant in the Teaching Initiation Program (PID) for the Mobile Software Development course (QXD0276), totaling 204 hours of activities under faculty supervision.',
+    'experience.monitor.desc2': 'Technical support for undergraduate students in Mobile application development, applying software architecture best practices, SOLID principles, and code organization.',
+    'experience.monitor.desc3': 'Conducted code reviews and debugging support, reinforcing code quality, readability, and maintainability, while promoting Git/GitHub version control best practices and developing teaching materials and practical workshops.',
+    'experience.monitor.tech': 'Mobile, SOLID, Code Review, Debugging, Git, GitHub, Software Architecture',
 
     'experience.brazil.role': 'Junior Front-End Developer',
     'experience.brazil.company': 'Brasil Cursinhos',
@@ -351,6 +352,7 @@ const translations = {
     
     // Skills
     'skills.title': 'Habilidades Técnicas',
+    'skills.ai': 'IA & LLMs',
     'skills.web3': 'Web3 & Blockchain',
     'skills.backend': 'Back-End',
     'skills.frontend': 'Front-End',
@@ -378,13 +380,13 @@ const translations = {
     'experience.ideedutec.desc3': 'Implementei fluxos de desenvolvimento conteinerizados com Docker, padronizando os ambientes e reduzindo falhas de integração no ciclo de CI/CD.',
     'experience.ideedutec.tech': 'PostgreSQL, Prisma ORM, Nest.js, Docker, CI/CD, APIs REST, TypeScript',
 
-    'experience.monitor.role': 'Monitor de Desenvolvimento de Software (Web e Mobile)',
+    'experience.monitor.role': 'Monitor de Desenvolvimento de Software para Dispositivos Móveis (PID)',
     'experience.monitor.company': 'Universidade Federal do Ceará (UFC)',
-    'experience.monitor.period': 'Março 2026 - Julho 2026',
-    'experience.monitor.desc1': 'Suporte técnico a alunos de graduação no desenvolvimento de aplicações Full Stack e Mobile, incluindo boas práticas de arquitetura de software, princípios SOLID e organização de código.',
-    'experience.monitor.desc2': 'Realização de Code Reviews e apoio na depuração (debugging), reforçando qualidade de código e manutenibilidade competências aplicáveis a qualquer stack, incluindo backend Java e desenvolvimento de smart contracts (onde revisão criteriosa de código é crítica).',
-    'experience.monitor.desc3': 'Disseminação de boas práticas de versionamento com Git/GitHub e fluxos colaborativos, bem como elaboração de materiais didáticos e oficinas técnicas.',
-    'experience.monitor.tech': 'Java, SOLID, Code Review, Debugging, Git/GitHub, React, Node.js, Mobile',
+    'experience.monitor.period': 'Março 2026 - Junho 2026',
+    'experience.monitor.desc1': 'Atuação como monitor bolsista no Programa de Iniciação à Docência (PID) na disciplina de Desenvolvimento de Software para Dispositivos Móveis (QXD0276), totalizando 204 horas de atividades sob orientação docente.',
+    'experience.monitor.desc2': 'Suporte técnico a alunos de graduação no desenvolvimento de aplicações Mobile, aplicando boas práticas de arquitetura de software, princípios SOLID e organização de código.',
+    'experience.monitor.desc3': 'Realização de Code Reviews e apoio na depuração (debugging), reforçando qualidade de código, legibilidade e manutenibilidade, além de disseminar boas práticas de versionamento com Git e GitHub e elaborar materiais didáticos e oficinas práticas.',
+    'experience.monitor.tech': 'Mobile, SOLID, Code Review, Debugging, Git, GitHub, Arquitetura de Software',
 
     'experience.brazil.role': 'Desenvolvedor Front-End Júnior',
     'experience.brazil.company': 'Brasil Cursinhos',
@@ -640,6 +642,7 @@ const translations = {
 
     // Skills
     'skills.title': 'Habilidades Técnicas',
+    'skills.ai': 'IA & LLMs',
     'skills.web3': 'Web3 & Blockchain',
     'skills.backend': 'Back-End',
     'skills.frontend': 'Front-End',
@@ -667,13 +670,13 @@ const translations = {
     'experience.ideedutec.desc3': 'Implementé flujos de desarrollo contenedorizados con Docker, estandarizando ambientes y reduciendo fallas de integración en el ciclo de CI/CD.',
     'experience.ideedutec.tech': 'PostgreSQL, Prisma ORM, Nest.js, Docker, CI/CD, APIs REST, TypeScript',
 
-    'experience.monitor.role': 'Monitor de Desarrollo de Software (Web y Mobile)',
+    'experience.monitor.role': 'Monitor de Desarrollo de Software para Dispositivos Móviles (PID)',
     'experience.monitor.company': 'Universidad Federal de Ceará (UFC)',
-    'experience.monitor.period': 'Marzo 2026 - Julio 2026',
-    'experience.monitor.desc1': 'Soporte técnico a estudiantes de grado en el desarrollo de aplicaciones Full Stack y Mobile, incluyendo buenas prácticas de arquitectura de software, principios SOLID y organización de código.',
-    'experience.monitor.desc2': 'Realización de Code Reviews y apoyo en depuración (debugging), reforzando calidad de código y mantenibilidad, competencias aplicables a cualquier stack.',
-    'experience.monitor.desc3': 'Diseminación de buenas prácticas de versionado con Git/GitHub y flujos colaborativos, así como elaboración de materiales didácticos y talleres técnicos.',
-    'experience.monitor.tech': 'Java, SOLID, Code Review, Debugging, Git/GitHub, React, Node.js, Mobile',
+    'experience.monitor.period': 'Marzo 2026 - Junio 2026',
+    'experience.monitor.desc1': 'Actuación como monitor becario en el Programa de Iniciación a la Docencia (PID) en la asignatura de Desarrollo de Software para Dispositivos Móviles (QXD0276), totalizando 204 horas de actividades bajo orientación docente.',
+    'experience.monitor.desc2': 'Soporte técnico a estudiantes de grado en el desarrollo de aplicaciones móviles, aplicando buenas prácticas de arquitectura de software, principios SOLID y organización de código.',
+    'experience.monitor.desc3': 'Realización de code reviews y apoyo en depuración (debugging), reforzando calidad, legibilidad y mantenibilidad del código, además de difundir buenas prácticas de versionado con Git y GitHub y elaborar materiales didácticos y talleres prácticos.',
+    'experience.monitor.tech': 'Mobile, SOLID, Code Review, Debugging, Git, GitHub, Arquitectura de Software',
 
     'experience.brazil.role': 'Desarrollador Front-End Junior',
     'experience.brazil.company': 'Brasil Cursinhos',

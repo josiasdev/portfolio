@@ -1,5 +1,5 @@
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Code2, Database, Cloud, Blocks, Wrench } from "lucide-react";
+import { Code2, Database, Cloud, Blocks, Wrench, Brain } from "lucide-react";
 
 type SkillCategory = {
   title: string;
@@ -12,29 +12,34 @@ const Skills = () => {
 
   const skillCategories: SkillCategory[] = [
     {
+      title: t('skills.ai'),
+      icon: Brain,
+      skills: ['Python', 'FastAPI', 'LangChain', 'RAG', 'Ollama (LLMs locais)', 'APIs REST'],
+    },
+    {
+      title: t('skills.backend'),
+      icon: Code2,
+      skills: ['Node.js', 'NestJS', 'TypeScript', 'Java', 'Spring Boot'],
+    },
+    {
+      title: t('skills.databases'),
+      icon: Database,
+      skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQL'],
+    },
+    {
+      title: t('skills.devops'),
+      icon: Cloud,
+      skills: ['Docker', 'Git', 'GitHub', 'CI/CD', 'AWS'],
+    },
+    {
       title: t('skills.web3'),
       icon: Blocks,
       skills: ['Solidity', 'Rust', 'Smart Contracts', 'Stellar (Soroban)', 'Ethereum (EVM)'],
     },
     {
-      title: t('skills.backend'),
-      icon: Code2,
-      skills: ['Node.js', 'NestJS', 'TypeScript', 'Express.js'],
-    },
-    {
-      title: t('skills.databases'),
-      icon: Database,
-      skills: ['PostgreSQL', 'MySQL', 'MongoDB'],
-    },
-    {
-      title: t('skills.devops'),
-      icon: Cloud,
-      skills: ['Docker', 'AWS', 'Git', 'GitHub'],
-    },
-    {
       title: t('skills.additional'),
       icon: Wrench,
-      skills: ['Clean Architecture', 'SOLID', 'RESTful APIs', 'Metodologias Ágeis (Scrum, Kanban)'],
+      skills: ['Clean Architecture', 'SOLID', 'Testes/QA', 'Debugging', 'Metodologias Ágeis (Scrum, Kanban)'],
     },
   ];
 
