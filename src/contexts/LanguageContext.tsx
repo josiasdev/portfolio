@@ -26,8 +26,8 @@ const translations = {
 
     // Hero
     'hero.roleBadge': 'Web 3.0 Resident Developer @ iRede',
-    'hero.title': 'Blockchain & Smart Contract Developer',
-    'hero.subtitle': 'Blockchain Developer | Smart Contract Developer | Solidity | Rust | Stellar | Ethereum | TypeScript',
+    'hero.title': 'Software Engineering Student (UFC)',
+    'hero.subtitle': 'Python, REST APIs, and LLMs | FastAPI, Docker, Git | Interested in AI Engineering and Agents',
     'hero.location': 'Quixadá - Ceará, Brazil',
     'hero.experience': '2+ years of professional experience',
     'hero.hackathons': 'Hackathon participant',
@@ -37,7 +37,7 @@ const translations = {
     
     // About
     'about.title': 'About Me',
-    'about.summary': 'My technical journey began between 2019 and 2021 with the IT Technical Course at EEEP Dr. Salomão Alves de Moura (Aracoiaba - Ceará, Brazil), graduating with a 9.67/10.0 GPA in technical subjects, where I built strong foundations in programming logic, web development (HTML/CSS, JS, PHP, MySQL), OOP with Java, and computer networking.\n\nIn 2021 I started my professional career as an IT Intern at Lucrei Cashback, working on rigorous manual testing in production with structured documentation of non-conformities - my first contact with QA processes - and technical mentoring of students. In 2022 I decided to focus entirely on the Software Engineering Bachelor\'s program at the Federal University of Ceará (UFC Quixadá Campus) to consolidate my fundamentals, covering the complete software development lifecycle, requirements engineering, system architecture, software testing (QA), academic tutoring, and active participation in hackathons.\n\nI returned to the market in 2025 and have been working intensively on backend and Web3 engineering ever since, now with more than 2 years of professional experience: I combine event-driven microservices (Java/Spring Boot) with deterministic EVM smart contracts (Solidity/Foundry) and Stellar (Soroban/Rust). I serve as a Web 3.0 Resident Developer at iRede, remain an active hackathon competitor, and am open to high-performance backend and blockchain protocol engineering roles.',
+    'about.summary': 'I am a Software Engineering student at the Federal University of Ceará (UFC Quixadá Campus, expected December 2027), and I enjoy building practical solutions with Python, REST APIs, and LLM integrations.\n\nI have published projects on GitHub, such as Tutor Crypto AI (Python, FastAPI, LangChain, RAG, and a local LLM with Ollama) and CandidatosAPI (FastAPI, MongoDB, and Swagger). I have also worked with backend development, SQL, Docker, Git, and testing/debugging routines in real-world experiences.\n\nI am currently looking for a remote AI Engineering internship to learn from a strong technical team and contribute to prototypes, automations, integrations, and tests. I am especially interested in agents, MCP, observability, and best practices for bringing AI into real-world use with quality.\n\nGitHub: https://github.com/josiasdev\nPortfolio: https://josias-batista-portfolio.vercel.app',
     'about.bento.backend': 'Backend & APIs',
     'about.bento.backend_desc': 'Scalable architectures with Java, Spring Boot, Node.js, and NestJS.',
     'about.bento.web3': 'Web3 & Blockchain',
@@ -317,8 +317,8 @@ const translations = {
 
     // Hero
     'hero.roleBadge': 'Desenvolvedor Residente em Web 3.0 no iRede',
-    'hero.title': 'Desenvolvedor Blockchain & Contratos Inteligentes',
-    'hero.subtitle': 'Desenvolvedor Blockchain | Desenvolvedor Contratos Inteligentes | Solidity | Rust | Stellar | Ethereum | TypeScript',
+    'hero.title': 'Estudante de Engenharia de Software (UFC)',
+    'hero.subtitle': 'Python, APIs REST e LLMs | FastAPI, Docker, Git | Interesse em Engenharia de IA e Agentes',
     'hero.location': 'Quixadá - Ceará, Brasil',
     'hero.experience': '2+ anos de experiência profissional',
     'hero.hackathons': 'Participante de hackathons',
@@ -328,7 +328,7 @@ const translations = {
     
     // About
     'about.title': 'Sobre Mim',
-    'about.summary': 'Minha jornada técnica começou entre 2019 e 2021 no Curso Técnico em Informática integrado ao Ensino Médio da EEEP Dr. Salomão Alves de Moura (Aracoiaba - Ceará), onde conquistei média de 9,67/10,0 nas disciplinas técnicas, desenvolvendo bases sólidas em lógica de programação, desenvolvimento web (HTML/CSS, JS, PHP, MySQL), POO em Java e redes de computadores.\n\nEm 2021, iniciei minha trajetória profissional como Estagiário de TI na Lucrei Cashback, atuando em testes manuais rigorosos em ambiente de produção com documentação estruturada de inconformidades - meu primeiro contato com processos de QA - e mentoria técnica de alunos. Em 2022, decidi me dedicar integralmente ao Bacharelado em Engenharia de Software da Universidade Federal do Ceará (UFC - Campus Quixadá) para consolidar meus fundamentos, abrangendo todo o ciclo de vida do desenvolvimento, engenharia e arquitetura de requisitos, testes de software (QA), atuação como Monitor Acadêmico e participação ativa em hackathons.\n\nRetornei ao mercado em 2025 e, desde então, venho atuando intensamente em engenharia backend e Web3, somando hoje mais de 2 anos de experiência profissional: uno a robustez de microsserviços e sistemas orientados a eventos (Java/Spring Boot) à criação de Smart Contracts determinísticos na EVM (Solidity/Foundry) e Stellar (Soroban/Rust). Atuo como Desenvolvedor Residente em Web 3.0 no Instituto iRede, mantenho participação ativa em hackathons e estou aberto a oportunidades em backend de alta performance e engenharia de protocolos blockchain.',
+    'about.summary': 'Sou estudante de Engenharia de Software na Universidade Federal do Ceará (UFC Campus Quixadá, previsão dezembro de 2027) e gosto de construir soluções práticas com Python, APIs REST e integrações com LLMs.\n\nTenho projetos publicados no GitHub, como o Tutor Crypto AI (Python, FastAPI, LangChain, RAG e LLM local com Ollama) e a CandidatosAPI (FastAPI, MongoDB e Swagger). Também já atuei com backend, SQL, Docker, Git e rotinas de testes/depuração em experiências reais.\n\nHoje busco uma oportunidade de estágio em Engenharia de IA, em formato remoto, para aprender com um time técnico forte e contribuir com protótipos, automações, integrações e testes. Tenho interesse especial em agentes, MCP, observabilidade e boas práticas para levar IA para uso real com qualidade.\n\nGitHub: https://github.com/josiasdev\nPortfólio: https://josias-batista-portfolio.vercel.app',
     'about.bento.backend': 'Backend & APIs',
     'about.bento.backend_desc': 'Arquiteturas escaláveis com Java, Spring Boot, Node.js e NestJS.',
     'about.bento.web3': 'Web3 & Blockchain',
@@ -606,8 +606,8 @@ const translations = {
 
     // Hero
     'hero.roleBadge': 'Desarrollador Residente Web 3.0 en iRede',
-    'hero.title': 'Desarrollador Blockchain y Contratos Inteligentes',
-    'hero.subtitle': 'Desarrollador Blockchain | Desarrollador Contratos Inteligentes | Solidity | Rust | Stellar | Ethereum | TypeScript',
+    'hero.title': 'Estudiante de Ingeniería de Software (UFC)',
+    'hero.subtitle': 'Python, APIs REST y LLMs | FastAPI, Docker, Git | Interés en Ingeniería de IA y Agentes',
     'hero.location': 'Quixadá - Ceará, Brasil',
     'hero.experience': 'Más de 2 años de experiencia profesional',
     'hero.hackathons': 'Participante de hackatones',
@@ -617,7 +617,7 @@ const translations = {
 
     // About
     'about.title': 'Sobre mí',
-    'about.summary': 'Mi trayectoria técnica comenzó entre 2019 y 2021 con el Curso Técnico en Informática en EEEP Dr. Salomão Alves de Moura (Aracoiaba - Ceará, Brasil), obteniendo un promedio de 9.67/10.0 en materias técnicas y construyendo bases sólidas en lógica de programación, desarrollo web (HTML/CSS, JS, PHP, MySQL), POO en Java y redes de computadoras.\n\nEn 2021 inicié mi trayectoria profesional como Pasante de TI en Lucrei Cashback, realizando pruebas manuales rigurosas en ambiente de producción con documentación estructurada de no conformidades - mi primer contacto con procesos de QA - y mentoría técnica a estudiantes. En 2022 decidí dedicarme por completo a la Licenciatura en Ingeniería de Software en la Universidad Federal de Ceará (UFC - Campus Quixadá) para consolidar mis fundamentos, abarcando todo el ciclo de vida del desarrollo, ingeniería y arquitectura de requisitos, pruebas de software (QA) y participación activa en hackatones.\n\nRegresé al mercado en 2025 y desde entonces he estado trabajando intensamente en ingeniería backend y Web3, sumando hoy más de 2 años de experiencia profesional: combino la solidez de microservicios (Java/Spring Boot) con el desarrollo de Smart Contracts deterministas en EVM (Solidity/Foundry) y Stellar (Soroban/Rust). Me desempeño como Desarrollador Residente en Web 3.0 en iRede, mantengo participación activa en hackatones y estoy abierto a oportunidades en backend de alto rendimiento e ingeniería de protocolos blockchain.',
+    'about.summary': 'Soy estudiante de Ingeniería de Software en la Universidad Federal de Ceará (UFC Campus Quixadá, previsto diciembre de 2027) y me gusta construir soluciones prácticas con Python, APIs REST e integraciones con LLMs.\n\nTengo proyectos publicados en GitHub, como Tutor Crypto AI (Python, FastAPI, LangChain, RAG y LLM local con Ollama) y CandidatosAPI (FastAPI, MongoDB y Swagger). También he trabajado con backend, SQL, Docker, Git y rutinas de pruebas/depuración en experiencias reales.\n\nActualmente busco una pasantía remota en Ingeniería de IA para aprender con un equipo técnico sólido y contribuir con prototipos, automatizaciones, integraciones y pruebas. Tengo especial interés en agentes, MCP, observabilidad y buenas prácticas para llevar la IA a uso real con calidad.\n\nGitHub: https://github.com/josiasdev\nPortafolio: https://josias-batista-portfolio.vercel.app',
     'about.bento.backend': 'Backend & APIs',
     'about.bento.backend_desc': 'Arquitecturas escalables con Java, Spring Boot, Node.js y NestJS.',
     'about.bento.web3': 'Web3 & Blockchain',
@@ -885,15 +885,39 @@ const translations = {
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
+const getInitialLanguage = (): Language => {
+  if (typeof window === 'undefined') return 'pt';
+  const path = window.location.pathname.toLowerCase();
+  if (path === '/en' || path.startsWith('/en/')) return 'en';
+  if (path === '/es' || path.startsWith('/es/')) return 'es';
+  if (path === '/pt' || path.startsWith('/pt/')) return 'pt';
+  const param = new URLSearchParams(window.location.search).get('lang');
+  if (param === 'en' || param === 'es' || param === 'pt') return param;
+  return 'pt';
+};
+
+const languageToPath = (lang: Language) => (lang === 'pt' ? '/' : `/${lang}`);
+
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguage] = useState<Language>('en');
+  const [language, setLanguageState] = useState<Language>(getInitialLanguage);
+
+  const setLanguage = (lang: Language) => {
+    setLanguageState(lang);
+    if (typeof window !== 'undefined') {
+      const nextPath = languageToPath(lang);
+      const currentPath = window.location.pathname.toLowerCase();
+      if (currentPath !== nextPath) {
+        window.history.pushState({}, '', `${nextPath}${window.location.hash}`);
+      }
+    }
+  };
 
   const t = (
     key: string,
     options?: { [key: string]: string | number }
   ): string => {
     const langTranslations = translations[language] as Record<string, string>;
-    const fallback = translations['en'] as Record<string, string>;
+    const fallback = translations['pt'] as Record<string, string>;
     let translation = langTranslations[key] || fallback[key] || key;
 
     if (options) {

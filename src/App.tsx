@@ -31,6 +31,9 @@ const App = () => (
             <Suspense fallback={<AppLoader />}>
               <Routes>
                 <Route path="/" element={<Index />} />
+                <Route path="/pt" element={<Index />} />
+                <Route path="/en" element={<Index />} />
+                <Route path="/es" element={<Index />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
               </Suspense>
