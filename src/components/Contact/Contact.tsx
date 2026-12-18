@@ -32,8 +32,8 @@ const Contact = () => {
     {
       icon: Mail,
       label: t('contact.email'),
-      value: 'josiasmartins098@gmail.com',
-      href: 'mailto:josiasmartins098@gmail.com',
+      value: 'josiasbatistadev@gmail.com',
+      href: 'mailto:josiasbatistadev@gmail.com',
       badgeUrl: 'https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white',
     },
     {

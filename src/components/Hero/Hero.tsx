@@ -138,7 +138,7 @@ const Hero = () => {
           />
         </a>
         <a
-          href="mailto:josiasmartins098@gmail.com"
+          href="mailto:josiasbatistadev@gmail.com"
           className="transition-opacity hover:opacity-85"
         >
           <img
