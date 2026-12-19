@@ -138,7 +138,7 @@ const Index = () => {
                                 : "text-muted-foreground group-hover:text-foreground"
                             }`}
                           >
-                            <span className="mr-2 opacity-60">{item.num}.</span>
+                            <span className="mr-2">{item.num}.</span>
                             {item.label}
                           </span>
                         </button>
