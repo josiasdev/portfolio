@@ -40,8 +40,8 @@ const Hero = () => {
           <img
             src={profileImage}
             alt="Francisco Josias da Silva Batista"
-            width={320}
-            height={384}
+            width={280}
+            height={336}
             fetchPriority="high"
             decoding="async"
             className="w-full h-full object-cover object-top"
