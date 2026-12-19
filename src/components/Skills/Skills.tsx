@@ -19,7 +19,7 @@ const Skills = () => {
     {
       title: t('skills.backend'),
       icon: Code2,
-      skills: ['Node.js', 'NestJS', 'TypeScript', 'Java', 'Spring Boot'],
+      skills: ['Node.js', 'NestJS', 'TypeScript', 'Java', 'Spring Boot', 'Rust', 'Axum', 'Microsserviços'],
     },
     {
       title: t('skills.databases'),
@@ -34,7 +34,7 @@ const Skills = () => {
     {
       title: t('skills.web3'),
       icon: Blocks,
-      skills: ['Solidity', 'Rust', 'Smart Contracts', 'Stellar (Soroban)', 'Ethereum (EVM)'],
+      skills: ['Solidity', 'Foundry', 'Rust', 'Smart Contracts', 'Stellar (Soroban)', 'Ethereum (EVM)', 'Web3'],
     },
     {
       title: t('skills.additional'),

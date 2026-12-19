@@ -27,7 +27,7 @@ const translations = {
     // Hero
     'hero.roleBadge': 'Web 3.0 Resident Developer @ iRede',
     'hero.title': 'Software Engineering Student (UFC)',
-    'hero.subtitle': 'Python, REST APIs, and LLMs | FastAPI, Docker, Git | Interested in AI Engineering and Agents',
+    'hero.subtitle': 'Blockchain & Backend Engineer | Solidity, Rust (Soroban), Java & TypeScript | Smart Contracts & Microservices',
     'hero.location': 'Quixadá - Ceará, Brazil',
     'hero.experience': '2+ years of professional experience',
     'hero.hackathons': 'Hackathon participant',
@@ -37,7 +37,7 @@ const translations = {
     
     // About
     'about.title': 'About Me',
-    'about.summary': 'I am a Software Engineering student at the Federal University of Ceará (UFC Quixadá Campus, expected December 2027), and I enjoy building practical solutions with Python, REST APIs, and LLM integrations.\n\nI have published projects on GitHub, such as Tutor Crypto AI (Python, FastAPI, LangChain, RAG, and a local LLM with Ollama) and CandidatosAPI (FastAPI, MongoDB, and Swagger). I have also worked with backend development, SQL, Docker, Git, and testing/debugging routines in real-world experiences.\n\nI am currently looking for a remote AI Engineering internship to learn from a strong technical team and contribute to prototypes, automations, integrations, and tests. I am especially interested in agents, MCP, observability, and best practices for bringing AI into real-world use with quality.\n\nGitHub: https://github.com/josiasdev\nPortfolio: https://josias-batista-portfolio.vercel.app',
+    'about.summary': 'Software Engineering student at the Federal University of Ceará (UFC Quixadá Campus) and Web 3.0 Resident Developer at iRede, focused on backend engineering and Smart Contract development.\n\nI combine service and API architecture (Java/Spring Boot, TypeScript, and Rust) with the construction of smart contracts and Web3 solutions (Solidity/Foundry and Stellar/Soroban).\n\nI have hands-on experience in hackathons and end-to-end projects, such as CoinConut (1st place at Corredores Digitais Bora Criar 2026; score 9.5 at Hackathon Web3 RESTIC 29) and StellarTrust Service (layered architecture in Rust with Soroban and a REST gateway in Axum).\n\nI also bring an academic and teaching background: teaching assistant in the Teaching Initiation Program (PID) at UFC Quixadá (204h in Mobile Software Development, Excellent grade), empirical research on coupling and evolutionary autonomy in microservices, and a technical degree in Informatics (GPA 9.67/10.0).\n\nI started my journey in QA/testing at Lucrei Cashback and evolved into distributed systems and Web3 development. I am seeking opportunities in backend engineering or Web3 and Smart Contracts development, contributing to the construction of APIs, scalable architectures, and smart contracts.\n\nGitHub: https://github.com/josiasdev\nPortfolio: https://josias-batista-portfolio.vercel.app',
     'about.bento.backend': 'Backend & APIs',
     'about.bento.backend_desc': 'Scalable architectures with Java, Spring Boot, Node.js, and NestJS.',
     'about.bento.web3': 'Web3 & Blockchain',
@@ -319,7 +319,7 @@ const translations = {
     // Hero
     'hero.roleBadge': 'Desenvolvedor Residente em Web 3.0 no iRede',
     'hero.title': 'Estudante de Engenharia de Software (UFC)',
-    'hero.subtitle': 'Python, APIs REST e LLMs | FastAPI, Docker, Git | Interesse em Engenharia de IA e Agentes',
+    'hero.subtitle': 'Blockchain & Backend Engineer | Solidity, Rust (Soroban), Java & TypeScript | Smart Contracts & Microsserviços',
     'hero.location': 'Quixadá - Ceará, Brasil',
     'hero.experience': '2+ anos de experiência profissional',
     'hero.hackathons': 'Participante de hackathons',
@@ -329,7 +329,7 @@ const translations = {
     
     // About
     'about.title': 'Sobre Mim',
-    'about.summary': 'Sou estudante de Engenharia de Software na Universidade Federal do Ceará (UFC Campus Quixadá, previsão dezembro de 2027) e gosto de construir soluções práticas com Python, APIs REST e integrações com LLMs.\n\nTenho projetos publicados no GitHub, como o Tutor Crypto AI (Python, FastAPI, LangChain, RAG e LLM local com Ollama) e a CandidatosAPI (FastAPI, MongoDB e Swagger). Também já atuei com backend, SQL, Docker, Git e rotinas de testes/depuração em experiências reais.\n\nHoje busco uma oportunidade de estágio em Engenharia de IA, em formato remoto, para aprender com um time técnico forte e contribuir com protótipos, automações, integrações e testes. Tenho interesse especial em agentes, MCP, observabilidade e boas práticas para levar IA para uso real com qualidade.\n\nGitHub: https://github.com/josiasdev\nPortfólio: https://josias-batista-portfolio.vercel.app',
+    'about.summary': 'Engenheiro de Software em formação pela Universidade Federal do Ceará (UFC Campus Quixadá) e Desenvolvedor Residente em Web 3.0 no iRede, com atuação em engenharia backend e desenvolvimento de Smart Contracts.\n\nUno arquitetura de serviços e APIs (Java/Spring Boot, TypeScript e Rust) à construção de contratos inteligentes e soluções Web3 (Solidity/Foundry e Stellar/Soroban).\n\nTenho experiência prática em hackathons e projetos de ponta a ponta, como a CoinConut (1º lugar no Corredores Digitais Bora Criar 2026; nota 9,5 no Hackathon Web3 RESTIC 29) e o StellarTrust Service (arquitetura em camadas em Rust com Soroban e gateway REST em Axum).\n\nTambém trago base acadêmica e didática: monitoria no Programa de Iniciação à Docência (PID) da UFC Quixadá (204h em Desenvolvimento de Software para Dispositivos Móveis, conceito Excelente), pesquisa empírica sobre acoplamento e autonomia evolutiva em microsserviços e formação técnica em Informática (média 9,67/10,0).\n\nIniciei minha trajetória em QA/testes na Lucrei Cashback e evoluí para o desenvolvimento de sistemas distribuídos e Web3. Busco oportunidades em engenharia backend ou desenvolvimento Web3 e Smart Contracts, contribuindo na construção de APIs, arquiteturas escaláveis e contratos inteligentes.\n\nGitHub: https://github.com/josiasdev\nPortfólio: https://josias-batista-portfolio.vercel.app',
     'about.bento.backend': 'Backend & APIs',
     'about.bento.backend_desc': 'Arquiteturas escaláveis com Java, Spring Boot, Node.js e NestJS.',
     'about.bento.web3': 'Web3 & Blockchain',
@@ -609,7 +609,7 @@ const translations = {
     // Hero
     'hero.roleBadge': 'Desarrollador Residente Web 3.0 en iRede',
     'hero.title': 'Estudiante de Ingeniería de Software (UFC)',
-    'hero.subtitle': 'Python, APIs REST y LLMs | FastAPI, Docker, Git | Interés en Ingeniería de IA y Agentes',
+    'hero.subtitle': 'Blockchain & Backend Engineer | Solidity, Rust (Soroban), Java & TypeScript | Smart Contracts & Microservicios',
     'hero.location': 'Quixadá - Ceará, Brasil',
     'hero.experience': 'Más de 2 años de experiencia profesional',
     'hero.hackathons': 'Participante de hackatones',
@@ -619,7 +619,7 @@ const translations = {
 
     // About
     'about.title': 'Sobre mí',
-    'about.summary': 'Soy estudiante de Ingeniería de Software en la Universidad Federal de Ceará (UFC Campus Quixadá, previsto diciembre de 2027) y me gusta construir soluciones prácticas con Python, APIs REST e integraciones con LLMs.\n\nTengo proyectos publicados en GitHub, como Tutor Crypto AI (Python, FastAPI, LangChain, RAG y LLM local con Ollama) y CandidatosAPI (FastAPI, MongoDB y Swagger). También he trabajado con backend, SQL, Docker, Git y rutinas de pruebas/depuración en experiencias reales.\n\nActualmente busco una pasantía remota en Ingeniería de IA para aprender con un equipo técnico sólido y contribuir con prototipos, automatizaciones, integraciones y pruebas. Tengo especial interés en agentes, MCP, observabilidad y buenas prácticas para llevar la IA a uso real con calidad.\n\nGitHub: https://github.com/josiasdev\nPortafolio: https://josias-batista-portfolio.vercel.app',
+    'about.summary': 'Ingeniero de Software en formación por la Universidad Federal de Ceará (UFC Campus Quixadá) y Desarrollador Residente en Web 3.0 en iRede, con actuación en ingeniería backend y desarrollo de Smart Contracts.\n\nUno la arquitectura de servicios y APIs (Java/Spring Boot, TypeScript y Rust) con la construcción de contratos inteligentes y soluciones Web3 (Solidity/Foundry y Stellar/Soroban).\n\nTengo experiencia práctica en hackatones y proyectos de principio a fin, como CoinConut (1er lugar en Corredores Digitais Bora Criar 2026; nota 9,5 en el Hackathon Web3 RESTIC 29) y StellarTrust Service (arquitectura en capas en Rust con Soroban y gateway REST en Axum).\n\nTambién cuento con base académica y didáctica: monitoría en el Programa de Iniciación a la Docencia (PID) de la UFC Quixadá (204h en Desarrollo de Software para Dispositivos Móviles, concepto Excelente), investigación empírica sobre acoplamiento y autonomía evolutiva en microservicios y formación técnica en Informática (promedio 9,67/10,0).\n\nInicié mi trayectoria en QA/pruebas en Lucrei Cashback y evolucioné hacia el desarrollo de sistemas distribuidos y Web3. Busco oportunidades en ingeniería backend o desarrollo Web3 y Smart Contracts, contribuyendo en la construcción de APIs, arquitecturas escalables y contratos inteligentes.\n\nGitHub: https://github.com/josiasdev\nPortafolio: https://josias-batista-portfolio.vercel.app',
     'about.bento.backend': 'Backend & APIs',
     'about.bento.backend_desc': 'Arquitecturas escalables con Java, Spring Boot, Node.js y NestJS.',
     'about.bento.web3': 'Web3 & Blockchain',
