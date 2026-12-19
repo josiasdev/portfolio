@@ -106,8 +106,8 @@ const Hackathons = () => {
             </div>
 
             {h.award && (
-              <div className="inline-flex items-center gap-1.5 text-xs font-mono text-amber-500 bg-amber-500/10 px-2.5 py-0.5 rounded border border-amber-500/20">
-                <Trophy className="h-3 w-3 fill-amber-500" />
+              <div className="inline-flex items-center gap-1.5 text-xs font-mono text-amber-700 dark:text-amber-400 bg-amber-500/10 px-2.5 py-0.5 rounded border border-amber-500/20">
+                <Trophy className="h-3 w-3 fill-amber-700 dark:fill-amber-400" />
                 <span>{h.award}</span>
               </div>
             )}
