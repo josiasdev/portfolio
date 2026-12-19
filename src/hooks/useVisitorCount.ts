@@ -1,11 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 
-const NAMESPACE = "josiasbatistaportfolio";
+const NAMESPACE = "josias-batista-portfolio";
 const KEY = "visits";
 const STORAGE_KEY = "portfolio_visit_counted_v1";
 
 type CounterResponse = {
-  count?: number;
   value?: number;
 };
 
@@ -18,9 +17,8 @@ export const useVisitorCount = () => {
     started.current = true;
 
     const hasCounted = sessionStorage.getItem(STORAGE_KEY) === "1";
-    const action = hasCounted ? "" : "up";
-    const base = `https://api.counterapi.dev/v1/${NAMESPACE}/${KEY}`;
-    const url = action ? `${base}/${action}` : base;
+    const action = hasCounted ? "get" : "hit";
+    const url = `https://abacus.jasoncameron.dev/${action}/${NAMESPACE}/${KEY}`;
 
     const controller = new AbortController();
     const timeout = window.setTimeout(() => controller.abort(), 4000);
@@ -31,9 +29,8 @@ export const useVisitorCount = () => {
         return res.json() as Promise<CounterResponse>;
       })
       .then((data) => {
-        const next = typeof data.count === "number" ? data.count : data.value;
-        if (typeof next === "number") {
-          setCount(next);
+        if (typeof data.value === "number") {
+          setCount(data.value);
           if (!hasCounted) sessionStorage.setItem(STORAGE_KEY, "1");
         }
       })
