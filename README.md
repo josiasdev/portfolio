@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-Este repositório contém o código-fonte do portfólio profissional de Francisco Josias da Silva Batista, Desenvolvedor Blockchain, Engenheiro de Protocolos e Especialista em Backend Java/Spring Boot.
+Este repositório contém o código-fonte do portfólio profissional de Francisco Josias da Silva Batista — **Blockchain & Backend Engineer | Solidity, Rust (Soroban), Java & TypeScript | Smart Contracts & Microsserviços**.
 
 A aplicação apresenta trajetórias profissionais, projetos em destaque na Web3 e backend tradicional, conquistas em hackathons globais, certificações técnicas verificáveis, formação acadêmica, idiomas e formulário transacional de contato.
 
@@ -14,9 +14,9 @@ O projeto adota a arquitetura visual Senior Minimalist (inspirada em brittanychi
 
 O site é organizado nas seguintes seções editoriais navegáveis:
 
-1. **Hero & Painel Lateral Fixo (Desktop)**: Seletores superiores de idioma e tema (`LanguageToggle` e `ThemeToggle`), foto de perfil ampliada, nome, cargo (Desenvolvedor Blockchain & Engenheiro de Protocolos), resumo de atuação (Web 3.0 Resident Developer @ iRede), badges de status, botões de ação de alto contraste (Ver Projetos, Entre em Contato e Download do Currículo em PDF adaptado por idioma), links sociais e menu de navegação lateral com as 9 seções.
-2. **01. Sobre Mim**: Narrativa dividida em três parágrafos cobrindo o ensino técnico com média 9,67/10,0 em Aracoiaba, o bacharelado em Engenharia de Software na UFC Quixadá e a atuação atual com microsserviços Java e Smart Contracts em Solidity (EVM) e Soroban (Stellar).
-3. **02. Habilidades**: Grade com 6 categorias técnicas organizadas (Web3 & Blockchain, Back-End Java/TypeScript, Bancos de Dados, DevOps & Ferramentas, Metodologias Ágeis, Habilidades Adicionais) com badges monoespaçados.
+1. **Hero & Painel Lateral Fixo (Desktop)**: Seletores superiores de idioma e tema (`LanguageToggle` e `ThemeToggle`), foto de perfil ampliada, nome, cargo/headline (`Blockchain & Backend Engineer | Solidity, Rust (Soroban), Java & TypeScript | Smart Contracts & Microsserviços`), badge de atuação (Desenvolvedor Residente em Web 3.0 no iRede), botões de ação de alto contraste (Ver Projetos, Entre em Contato e Download do Currículo em PDF adaptado por idioma), links sociais e menu de navegação lateral com as 9 seções.
+2. **01. Sobre Mim**: Apresentação completa em Português, Inglês e Espanhol cobrindo a formação em Engenharia de Software na UFC Campus Quixadá, a residência Web 3.0 no iRede, arquitetura backend e Smart Contracts (Java/Spring Boot, TypeScript, Rust, Solidity/Foundry, Stellar/Soroban, Axum), destaques como CoinConut e StellarTrust Service, monitoria no PID (204h, conceito Excelente), pesquisa empírica em microsserviços, formação técnica em Informática (média 9,67/10,0) e início em QA/testes na Lucrei Cashback.
+3. **02. Habilidades**: Grade com 6 categorias técnicas organizadas (`IA & LLMs`, `Back-End`, `Bancos de Dados`, `DevOps & Cloud`, `Web3 & Blockchain` e `Habilidades Adicionais`) com badges monoespaçados — incluindo `Rust`, `Axum`, `Microsserviços`, `Foundry`, `Web3`, `Solidity`, `Stellar (Soroban)`, `Java`, `Spring Boot`, `TypeScript`, `APIs REST` e `Testes/QA`.
 4. **03. Experiência**: Timeline em formato grid com períodos monoespaçados à esquerda, cargo e empresa destacados, descrições objetivas e tags de tecnologias aplicadas.
 5. **04. Projetos**: 4 projetos Web3/Solidity/Rust em destaque por padrão (COINCONUT, EloCiv, ChainMed, SyloPay), filtros por categoria (Web3, Backend, Java, Python, Rust, .NET), contagem ao vivo de stars da API do GitHub, tags em `font-mono`, links diretos para código/demonstrações e botão expansível "Ver Todos os Projetos".
 6. **05. Hackathons**: Registro de participações e premiações em maratonas globais (PULSO Hackathon Stellar, UNICEF Youth Challenge Blockchain 2026, Hack Meridian, SUI Hackathon, HackaLedger XRPL).
