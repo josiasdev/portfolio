@@ -1,4 +1,4 @@
-import { useState, useEffect, lazy, Suspense } from "react";
+import { useState, useEffect, lazy, Suspense, useRef } from "react";
 import { Helmet } from "react-helmet-async";
 import { useLanguage } from "@/contexts/LanguageContext";
 import Header from "@/components/Header/Header";
@@ -49,8 +49,10 @@ const Index = () => {
     }
   };
 
+  const scrollTicking = useRef(false);
+
   useEffect(() => {
-    const handleScroll = () => {
+    const updateActiveSection = () => {
       const isAtBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 80;
       if (isAtBottom) {
         setActiveSection("contact");
@@ -69,13 +71,22 @@ const Index = () => {
       }
     };
 
+    const handleScroll = () => {
+      if (scrollTicking.current) return;
+      scrollTicking.current = true;
+      window.requestAnimationFrame(() => {
+        updateActiveSection();
+        scrollTicking.current = false;
+      });
+    };
+
     window.addEventListener("scroll", handleScroll, { passive: true });
-    handleScroll();
-    const timer = setTimeout(handleScroll, 300);
+    updateActiveSection();
+    const timer = window.setTimeout(updateActiveSection, 300);
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
-      clearTimeout(timer);
+      window.clearTimeout(timer);
     };
   }, [language]);
 

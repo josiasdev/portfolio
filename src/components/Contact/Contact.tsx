@@ -35,6 +35,8 @@ const Contact = () => {
       value: 'josiasbatistadev@gmail.com',
       href: 'mailto:josiasbatistadev@gmail.com',
       badgeUrl: 'https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white',
+      badgeWidth: 87,
+      badgeHeight: 28,
     },
     {
       icon: Linkedin,
@@ -42,6 +44,8 @@ const Contact = () => {
       value: 'josias-batista',
       href: 'https://linkedin.com/in/josias-batista',
       badgeUrl: 'https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white',
+      badgeWidth: 91,
+      badgeHeight: 28,
     },
     {
       icon: Phone,
@@ -49,6 +53,8 @@ const Contact = () => {
       value: 'josiasdev',
       href: 'https://github.com/josiasdev',
       badgeUrl: 'https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white',
+      badgeWidth: 96,
+      badgeHeight: 28,
     },
     {
       icon: Phone,
@@ -56,6 +62,8 @@ const Contact = () => {
       value: '+55 (85) 98231-7976',
       href: 'tel:+5585982317976',
       badgeUrl: null,
+      badgeWidth: 0,
+      badgeHeight: 0,
     },
   ];
 
@@ -134,7 +142,15 @@ const Contact = () => {
             >
               <div className="flex items-center space-x-3 min-w-0 flex-1 mr-2">
                 {item.badgeUrl ? (
-                  <img src={item.badgeUrl} alt={item.label} className="h-5 sm:h-6 rounded flex-shrink-0" />
+                  <img
+                    src={item.badgeUrl}
+                    alt={item.label}
+                    width={item.badgeWidth}
+                    height={item.badgeHeight}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-5 sm:h-6 rounded flex-shrink-0"
+                  />
                 ) : (
                   <item.icon className="h-4 w-4 text-primary flex-shrink-0" />
                 )}
