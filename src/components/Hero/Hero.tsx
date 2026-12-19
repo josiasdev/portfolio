@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
-import { Github, Linkedin, Mail, MapPin, Phone, FileText, Briefcase, Trophy } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, Phone, FileText, Briefcase, Trophy, Eye } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useVisitorCount } from "@/hooks/useVisitorCount";
 import profileImage from "@/assets/profile.webp";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 
@@ -12,7 +13,10 @@ const cvFileMap: Record<string, string> = {
 
 const Hero = () => {
   const { t, language } = useLanguage();
+  const visitCount = useVisitorCount();
   const currentCvFile = cvFileMap[language] || cvFileMap.pt;
+  const formattedVisits =
+    typeof visitCount === "number" ? new Intl.NumberFormat(language).format(visitCount) : null;
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -77,6 +81,12 @@ const Hero = () => {
           <Phone className="h-3.5 w-3.5 text-primary" />
           <span>+55 (85) 98231-7976</span>
         </div>
+        {formattedVisits && (
+          <div className="flex items-center gap-1.5" aria-label={`${formattedVisits} ${t('hero.visits')}`}>
+            <Eye className="h-3.5 w-3.5 text-primary" />
+            <span>{formattedVisits} {t('hero.visits')}</span>
+          </div>
+        )}
       </div>
 
       {/* Action Buttons */}

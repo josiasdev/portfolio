@@ -87,15 +87,24 @@ const Index = () => {
     ? t("seo.description")
     : "Portfólio de Josias Batista - Desenvolvedor Blockchain & Contratos Inteligentes especializado em Solidity, Rust, Smart Contracts, Stellar (Soroban), Ethereum (EVM), Foundry, TypeScript e DeFi.";
 
+  const siteUrl = "https://josias-batista-portfolio.vercel.app";
+  const canonicalPath = language === "pt" ? "/" : `/${language}`;
+  const canonicalUrl = `${siteUrl}${canonicalPath}`;
+  const ogLocale = language === "pt" ? "pt_BR" : language === "es" ? "es_ES" : "en_US";
+
   return (
     <div className="min-h-screen bg-background text-foreground selection:bg-primary/20 selection:text-primary">
-      <Helmet htmlAttributes={{ lang: language }}>
+      <Helmet htmlAttributes={{ lang: language === "pt" ? "pt-BR" : language }}>
         <title>{seoTitle}</title>
         <meta name="description" content={seoDescription} />
+        <link rel="canonical" href={canonicalUrl} />
+        <meta property="og:locale" content={ogLocale} />
+        <meta property="og:url" content={canonicalUrl} />
         <meta property="og:title" content={seoTitle} />
         <meta property="og:description" content={seoDescription} />
         <meta name="twitter:title" content={seoTitle} />
         <meta name="twitter:description" content={seoDescription} />
+        <meta name="twitter:url" content={canonicalUrl} />
       </Helmet>
 
       {/* Mobile Top & Bottom Navigation */}
