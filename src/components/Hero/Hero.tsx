@@ -40,8 +40,8 @@ const Hero = () => {
           <img
             src={profileImage}
             alt="Francisco Josias da Silva Batista"
-            width={480}
-            height={576}
+            width={320}
+            height={384}
             fetchPriority="high"
             decoding="async"
             className="w-full h-full object-cover object-top"
@@ -83,12 +83,14 @@ const Hero = () => {
           <Phone className="h-3.5 w-3.5 text-primary" />
           <span>+55 (85) 98231-7976</span>
         </div>
-        {formattedVisits && (
-          <div className="flex items-center gap-1.5" aria-label={`${formattedVisits} ${t('hero.visits')}`}>
-            <Eye className="h-3.5 w-3.5 text-primary" />
-            <span>{formattedVisits} {t('hero.visits')}</span>
-          </div>
-        )}
+        <div
+          className={`flex items-center gap-1.5 ${formattedVisits ? "" : "invisible"}`}
+          aria-label={formattedVisits ? `${formattedVisits} ${t('hero.visits')}` : undefined}
+          aria-hidden={!formattedVisits}
+        >
+          <Eye className="h-3.5 w-3.5 text-primary" />
+          <span>{formattedVisits ?? "0"} {t('hero.visits')}</span>
+        </div>
       </div>
 
       {/* Action Buttons */}
@@ -138,7 +140,7 @@ const Hero = () => {
             height={28}
             loading="lazy"
             decoding="async"
-            className="h-7 rounded"
+            className="h-7 w-auto rounded"
           />
         </a>
         <a
@@ -154,7 +156,7 @@ const Hero = () => {
             height={28}
             loading="lazy"
             decoding="async"
-            className="h-7 rounded"
+            className="h-7 w-auto rounded"
           />
         </a>
         <a
@@ -168,7 +170,7 @@ const Hero = () => {
             height={28}
             loading="lazy"
             decoding="async"
-            className="h-7 rounded"
+            className="h-7 w-auto rounded"
           />
         </a>
       </div>

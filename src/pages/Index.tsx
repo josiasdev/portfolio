@@ -1,27 +1,20 @@
-import { useState, useEffect, lazy, Suspense, useRef } from "react";
+import { useState, useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { useLanguage } from "@/contexts/LanguageContext";
 import Header from "@/components/Header/Header";
 import Hero from "@/components/Hero/Hero";
 import ThemeToggle from "@/components/ThemeToggle/ThemeToggle";
 import LanguageToggle from "@/components/LanguageToggle/LanguageToggle";
-
-const About = lazy(() => import("@/components/About/About"));
-const Skills = lazy(() => import("@/components/Skills/Skills"));
-const Experience = lazy(() => import("@/components/Experience/Experience"));
-const Projects = lazy(() => import("@/components/Projects/Projects"));
-const Hackathons = lazy(() => import("@/components/Hackathons/Hackathons"));
-const Education = lazy(() => import("@/components/Education/Education"));
-const Certifications = lazy(() => import("@/components/Certifications/Certifications"));
-const LanguagesSection = lazy(() => import("@/components/Languages/Languages"));
-const Contact = lazy(() => import("@/components/Contact/Contact"));
-const Footer = lazy(() => import("@/components/Footer/Footer"));
-
-const SectionLoader = () => (
-  <div className="flex h-32 w-full items-center justify-center">
-    <div className="h-6 w-6 border-2 border-primary/30 border-t-primary rounded-full animate-spin" />
-  </div>
-);
+import About from "@/components/About/About";
+import Skills from "@/components/Skills/Skills";
+import Experience from "@/components/Experience/Experience";
+import Projects from "@/components/Projects/Projects";
+import Hackathons from "@/components/Hackathons/Hackathons";
+import Education from "@/components/Education/Education";
+import Certifications from "@/components/Certifications/Certifications";
+import LanguagesSection from "@/components/Languages/Languages";
+import Contact from "@/components/Contact/Contact";
+import Footer from "@/components/Footer/Footer";
 
 const Index = () => {
   const { t, language } = useLanguage();
@@ -147,7 +140,7 @@ const Index = () => {
                           className="group flex items-center py-1.5 transition-all text-left"
                         >
                           <span
-                            className={`mr-4 h-px transition-all duration-300 ${
+                            className={`mr-4 h-px transition-[width,background-color] duration-300 ${
                               isActive
                                 ? "w-16 bg-primary"
                                 : "w-8 bg-border group-hover:w-16 group-hover:bg-foreground"
@@ -174,17 +167,15 @@ const Index = () => {
 
           {/* Right Column: Scrollable Main Content */}
           <main className="pt-12 lg:w-[54%] lg:py-24 space-y-20">
-            <Suspense fallback={<SectionLoader />}>
-              <About />
-              <Skills />
-              <Experience />
-              <Projects />
-              <Hackathons />
-              <Education />
-              <Certifications />
-              <LanguagesSection />
-              <Contact />
-            </Suspense>
+            <About />
+            <Skills />
+            <Experience />
+            <Projects />
+            <Hackathons />
+            <Education />
+            <Certifications />
+            <LanguagesSection />
+            <Contact />
 
             <div className="pb-20 md:pb-0 pt-8 border-t border-border/40">
               <Footer />

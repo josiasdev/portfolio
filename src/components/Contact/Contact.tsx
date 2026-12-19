@@ -149,7 +149,7 @@ const Contact = () => {
                     height={item.badgeHeight}
                     loading="lazy"
                     decoding="async"
-                    className="h-5 sm:h-6 rounded flex-shrink-0"
+                    className="h-5 sm:h-6 w-auto rounded flex-shrink-0"
                   />
                 ) : (
                   <item.icon className="h-4 w-4 text-primary flex-shrink-0" />
