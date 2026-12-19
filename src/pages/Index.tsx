@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, lazy, Suspense } from "react";
 import { Helmet } from "react-helmet-async";
 import { useLanguage } from "@/contexts/LanguageContext";
 import Header from "@/components/Header/Header";
@@ -14,7 +14,8 @@ import Education from "@/components/Education/Education";
 import Certifications from "@/components/Certifications/Certifications";
 import LanguagesSection from "@/components/Languages/Languages";
 import Contact from "@/components/Contact/Contact";
-import Footer from "@/components/Footer/Footer";
+
+const Footer = lazy(() => import("@/components/Footer/Footer"));
 
 const Index = () => {
   const { t, language } = useLanguage();
@@ -42,45 +43,29 @@ const Index = () => {
     }
   };
 
-  const scrollTicking = useRef(false);
-
   useEffect(() => {
-    const updateActiveSection = () => {
-      const isAtBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 80;
-      if (isAtBottom) {
-        setActiveSection("contact");
-        return;
-      }
+    const sectionIds = navItems.map((n) => n.id);
+    const visible = new Set<string>();
 
-      const sectionIds = navItems.map((n) => n.id);
-      const scrollPosition = window.scrollY + 140;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) visible.add(entry.target.id);
+          else visible.delete(entry.target.id);
+        });
 
-      for (let i = sectionIds.length - 1; i >= 0; i--) {
-        const el = document.getElementById(sectionIds[i]);
-        if (el && scrollPosition >= el.offsetTop) {
-          setActiveSection(sectionIds[i]);
-          break;
-        }
-      }
-    };
+        const active = sectionIds.find((id) => visible.has(id));
+        if (active) setActiveSection((prev) => (prev === active ? prev : active));
+      },
+      { root: null, rootMargin: "-20% 0px -60% 0px", threshold: 0 }
+    );
 
-    const handleScroll = () => {
-      if (scrollTicking.current) return;
-      scrollTicking.current = true;
-      window.requestAnimationFrame(() => {
-        updateActiveSection();
-        scrollTicking.current = false;
-      });
-    };
+    sectionIds.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    updateActiveSection();
-    const timer = window.setTimeout(updateActiveSection, 300);
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-      window.clearTimeout(timer);
-    };
+    return () => observer.disconnect();
   }, [language]);
 
   const seoTitle = t("seo.title") && t("seo.title") !== "seo.title"
@@ -178,7 +163,9 @@ const Index = () => {
             <Contact />
 
             <div className="pb-20 md:pb-0 pt-8 border-t border-border/40">
-              <Footer />
+              <Suspense fallback={<div style={{ minHeight: "2rem" }} aria-hidden="true" />}>
+                <Footer />
+              </Suspense>
             </div>
           </main>
 
