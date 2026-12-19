@@ -134,6 +134,7 @@ const Hackathons = () => {
                     href={h.github}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={`${t('projects.viewCode')} ${h.project}`}
                     className="inline-flex items-center gap-1 text-muted-foreground hover:text-primary transition-colors"
                   >
                     <Github className="h-3.5 w-3.5" />
@@ -145,6 +146,7 @@ const Hackathons = () => {
                     href={h.demo}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={`${t('projects.viewDemo')} ${h.project}`}
                     className="inline-flex items-center gap-1 text-muted-foreground hover:text-primary transition-colors"
                   >
                     <ExternalLink className="h-3.5 w-3.5" />
