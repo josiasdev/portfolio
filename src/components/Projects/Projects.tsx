@@ -20,9 +20,12 @@ const ProjectCard = ({ project }: { project: Project }) => {
       const repoPath = project.github.replace("https://github.com/", "").replace(/\/$/, "");
       if (repoPath.includes("/")) {
         fetch(`https://api.github.com/repos/${repoPath}`)
-          .then(res => res.json())
-          .then(data => {
-            if (data.stargazers_count !== undefined && data.stargazers_count > 0) {
+          .then((res) => {
+            if (!res.ok) return null;
+            return res.json();
+          })
+          .then((data) => {
+            if (data && data.stargazers_count !== undefined && data.stargazers_count > 0) {
               setStars(data.stargazers_count);
             }
           })
@@ -69,6 +72,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
               href={project.github}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label={`${t('projects.viewCode')} — ${project.title}`}
               className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-primary transition-colors"
             >
               <Github className="h-3.5 w-3.5" />
@@ -80,6 +84,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
               href={project.demo}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label={`${t('projects.viewDemo')} — ${project.title}`}
               className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-primary transition-colors"
             >
               <ExternalLink className="h-3.5 w-3.5" />
