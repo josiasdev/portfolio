@@ -83,13 +83,9 @@ const Hero = () => {
           <Phone className="h-3.5 w-3.5 text-primary" />
           <span>+55 (85) 98231-7976</span>
         </div>
-        <div
-          className={`flex items-center gap-1.5 ${formattedVisits ? "" : "invisible"}`}
-          aria-label={formattedVisits ? `${formattedVisits} ${t('hero.visits')}` : undefined}
-          aria-hidden={!formattedVisits}
-        >
+        <div className="flex items-center gap-1.5" aria-label={formattedVisits ? `${formattedVisits} ${t('hero.visits')}` : t('hero.visits')}>
           <Eye className="h-3.5 w-3.5 text-primary" />
-          <span>{formattedVisits ?? "0"} {t('hero.visits')}</span>
+          <span>{formattedVisits ?? "..."} {t('hero.visits')}</span>
         </div>
       </div>
 
