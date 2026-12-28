@@ -16,7 +16,7 @@ const About = () => {
         {t("about.summary")
           .split("\n\n")
           .map((paragraph, idx) => (
-            <p key={idx}>{paragraph}</p>
+            <p key={idx} className="whitespace-pre-line">{paragraph}</p>
           ))}
       </div>
     </section>
