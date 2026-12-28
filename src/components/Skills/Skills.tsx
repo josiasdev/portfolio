@@ -14,7 +14,7 @@ const Skills = () => {
     {
       title: t('skills.ai'),
       icon: Brain,
-      skills: ['Python', 'FastAPI', 'LangChain', 'RAG', 'Ollama (LLMs locais)', 'APIs REST'],
+      skills: ['AI Engineering', 'AI Architecture', 'Generative AI', 'RAG', 'AI Agents', 'LLMs', 'LangChain', 'Ollama', 'Embeddings', 'Prompt Engineering', 'Python', 'FastAPI', 'APIs REST'],
     },
     {
       title: t('skills.backend'),
@@ -24,7 +24,7 @@ const Skills = () => {
     {
       title: t('skills.databases'),
       icon: Database,
-      skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQL'],
+      skills: ['SQL', 'PostgreSQL', 'MySQL', 'MongoDB', 'ChromaDB'],
     },
     {
       title: t('skills.devops'),
