@@ -21,8 +21,8 @@ const translations = {
     'nav.languages': 'Languages',
     'nav.contact': 'Contact',
     // SEO
-    'seo.title': 'Josias Batista | Blockchain & Smart Contract Developer',
-    'seo.description': 'Portfolio of Josias Batista - Blockchain & Smart Contract Developer specializing in Solidity, Rust, Smart Contracts, Stellar (Soroban), Ethereum (EVM), Foundry, TypeScript, and DeFi.',
+    'seo.title': 'Josias Batista | AI Engineer & Backend Python | RAG, AI Agents & Web3',
+    'seo.description': 'Portfolio of Josias Batista - Software Engineering student (UFC) focused on AI Engineering, AI Architecture, RAG, AI Agents, LLMs, Python, FastAPI, LangChain, Docker, and SQL, with solid experience in Backend and Web3.',
 
     // Hero
     'hero.roleBadge': 'Web 3.0 Resident Developer @ iRede',
@@ -39,14 +39,14 @@ const translations = {
     // About
     'about.title': 'About Me',
     'about.summary': 'I build Applied Artificial Intelligence and Backend solutions, focusing on AI agents, RAG (Retrieval-Augmented Generation) architectures, LLM integration, and process automation using Python, FastAPI, and LangChain.\n\nMy focus lies at the intersection of Software Engineering and Artificial Intelligence—especially in building reliable, scalable applications integrated with business systems.\n\nI am an undergraduate Software Engineering student at the Federal University of Ceará (UFC – Quixadá Campus), expected to graduate in December 2027. I have professional experience in Full Stack development, working on projects across fintech, education, and Web 3.0.\n\nExperience & Achievements:\n- Tutor Crypto AI | Artificial Intelligence & RAG: Built a personalized educational agent for my undergraduate thesis at UFC using Python, FastAPI, LangChain, ChromaDB, Ollama, and Streamlit. The project explores semantic retrieval, embeddings, prompt engineering, and document-grounded response generation.\n- Instituto iRede | Web 3.0 Development Residency: Ranked 8th nationally with a score of 9.08/10. Developed smart contracts in Solidity and integrated APIs and oracles, focusing on traceability and process automation.\n- CoinConut | Blockchain & Sustainability: 1st place at Corredores Digitais Bora Criar 2026 and scored 9.5 at Hackathon Web3 RESTIC 29 with a traceability solution for reverse logistics.\n- SwitchPay & iDEEDUTEC | Full Stack Development: Built REST APIs, financial systems, and educational platforms, working with business rules, relational databases, and system integrations.\n\nTechnical Skills:\n- Artificial Intelligence: AI Engineering, AI Architecture, Generative AI, RAG, AI Agents, LLMs, LangChain, Ollama, Embeddings, and Prompt Engineering.\n- Backend: Python, FastAPI, TypeScript, Node.js, NestJS, and REST APIs.\n- Data: SQL, PostgreSQL, MySQL, MongoDB, and ChromaDB.\n- Software Engineering: Docker, Git, CI/CD, Clean Architecture, SOLID, and automated testing.\n\nOpportunities:\nI am seeking internship or junior opportunities in AI Engineering, Applied AI, Generative AI, and Python Backend Development (remote or hybrid). I am open to connections, technical challenges, and projects that use Artificial Intelligence to solve real-world problems.\n\nGitHub: https://github.com/josiasdev\nPortfolio: https://josias-batista-portfolio.vercel.app',
-    'about.bento.backend': 'Backend & APIs',
-    'about.bento.backend_desc': 'Scalable architectures with Java, Spring Boot, Node.js, and NestJS.',
+    'about.bento.backend': 'AI Engineering & RAG',
+    'about.bento.backend_desc': 'AI Agents, RAG architectures, LLM integration, LangChain, Ollama, embeddings, and prompt engineering.',
     'about.bento.web3': 'Web3 & Blockchain',
-    'about.bento.web3_desc': 'Smart Contracts (Solidity/EVM), DeFi primitives, and Oracles.',
-    'about.bento.frontend': 'Modern Frontend',
-    'about.bento.frontend_desc': 'Interactive UIs using React, Next.js, and TypeScript.',
-    'about.bento.database': 'Data & Architecture',
-    'about.bento.database_desc': 'PostgreSQL, Prisma ORM, database modeling, and CI/CD pipelines.',
+    'about.bento.web3_desc': 'Smart Contracts (Solidity/EVM and Rust/Soroban), oracles, and on-chain traceability.',
+    'about.bento.frontend': 'Full Stack & Architecture',
+    'about.bento.frontend_desc': 'Node.js, NestJS, Java/Spring Boot, React, Next.js, TypeScript, Clean Architecture, and CI/CD.',
+    'about.bento.database': 'Backend Python & Data',
+    'about.bento.database_desc': 'Scalable APIs with Python, FastAPI, SQL, PostgreSQL, ChromaDB, and Docker containerization.',
 
     // GitHub Stats
     'github.title': 'GitHub Activity',
@@ -127,6 +127,7 @@ const translations = {
     'projects.showLess': 'Show Featured Projects',
 
     'projects.filters.all': 'All',
+    'projects.filters.ai': 'AI & RAG',
     'projects.filters.backend': 'Back-End',
     'projects.filters.web3': 'Web3',
     'projects.filters.java': 'Java',
@@ -141,7 +142,7 @@ const translations = {
     'projects.elociv.desc': 'Decentralized Web3 platform for UNICEF Youth Challenge 2026 anchoring W3C Verifiable Credentials for youth civic engagement onto Stellar Soroban smart contracts (elociv-registry), featuring a portable civic wallet and geolocalized SDG mapping.',
 
     'projects.tutorcrypto.title': 'Crypto & Web3 AI Tutor Agent',
-    'projects.tutorcrypto.desc': 'Adaptive AI Tutor Agent for Web3, DeFi, and Blockchain using RAG (Retrieval-Augmented Generation) with local LLMs (Llama 3.1 & Ollama) for complete data privacy. Research thesis project at UFC.',
+    'projects.tutorcrypto.desc': 'Adaptive AI Tutor Agent for Web3, DeFi, and Blockchain using RAG (Retrieval-Augmented Generation), embeddings, and local LLMs. Built with Python, FastAPI, LangChain, ChromaDB, Ollama, and Streamlit for my undergraduate thesis at UFC.',
 
     'projects.relatorioaniversariantes.title': 'Automated Birthday Reports Scraper',
     'projects.relatorioaniversariantes.desc': 'Automated web scraping and reporting API built with Java 17, Spring Boot, Headless Selenium, and OpenPDF to extract ERP member data, format consolidated PDF reports, and automatically dispatch via WhatsApp (Evolution API).',
@@ -314,8 +315,8 @@ const translations = {
     'nav.languages': 'Idiomas',
     'nav.contact': 'Contato',
     // SEO
-    'seo.title': 'Josias Batista | Desenvolvedor Blockchain & Contratos Inteligentes',
-    'seo.description': 'Portfólio de Josias Batista - Desenvolvedor Blockchain & Contratos Inteligentes especializado em Solidity, Rust, Smart Contracts, Stellar (Soroban), Ethereum (EVM), Foundry, TypeScript e DeFi.',
+    'seo.title': 'Josias Batista | AI Engineer & Backend Python | RAG, Agentes de IA & Web3',
+    'seo.description': 'Portfólio de Josias Batista - Engenheiro de Software em formação (UFC) focado em AI Engineering, Arquitetura de IA, RAG, Agentes de IA, LLMs, Python, FastAPI, LangChain, Docker e SQL, com experiência sólida em Backend e Web3.',
 
     // Hero
     'hero.roleBadge': 'Desenvolvedor Residente em Web 3.0 no iRede',
@@ -332,14 +333,14 @@ const translations = {
     // About
     'about.title': 'Sobre Mim',
     'about.summary': 'Desenvolvo soluções de Inteligência Artificial aplicada e Backend, com foco em agentes de IA, arquiteturas RAG (Retrieval-Augmented Generation), integração de LLMs e automação de processos utilizando Python, FastAPI e LangChain.\n\nMeu interesse está na interseção entre Engenharia de Software e Inteligência Artificial, especialmente na construção de aplicações confiáveis, escaláveis e integradas a sistemas de negócio.\n\nSou graduando em Engenharia de Software pela Universidade Federal do Ceará (UFC Campus Quixadá), com previsão de conclusão em dezembro de 2027. Possuo experiência profissional em desenvolvimento Full Stack, atuando em projetos nos setores de tecnologia financeira, educação e Web 3.0.\n\nExperiências e Conquistas:\n- Tutor Crypto AI | Inteligência Artificial e RAG: Desenvolvimento de um agente educacional personalizado para meu TCC na UFC, utilizando Python, FastAPI, LangChain, ChromaDB, Ollama e Streamlit. O projeto explora recuperação semântica, embeddings, engenharia de prompts e geração de respostas fundamentadas em documentos.\n- Instituto iRede | Residência em Desenvolvimento Web 3.0: Selecionado em 8º lugar nacional, com nota 9,08/10. Desenvolvimento de contratos inteligentes em Solidity, integração com APIs e oráculos, com foco em rastreabilidade e automação de processos.\n- CoinConut | Blockchain e Sustentabilidade: 1º lugar no Corredores Digitais Bora Criar 2026 e nota 9,5 no Hackathon Web3 RESTIC 29, com uma solução de rastreabilidade para logística reversa.\n- SwitchPay e iDEEDUTEC | Desenvolvimento Full Stack: Desenvolvimento de APIs REST, sistemas financeiros e plataformas educacionais, trabalhando com regras de negócio, bancos de dados relacionais e integração entre sistemas.\n\nCompetências Técnicas:\n- Inteligência Artificial: AI Engineering, AI Architecture, IA Generativa, RAG, Agentes de IA, LLMs, LangChain, Ollama, Embeddings e Prompt Engineering.\n- Backend: Python, FastAPI, TypeScript, Node.js, NestJS e APIs REST.\n- Dados: SQL, PostgreSQL, MySQL, MongoDB e ChromaDB.\n- Engenharia de Software: Docker, Git, CI/CD, Clean Architecture, SOLID e testes automatizados.\n\nOportunidades:\nBusco oportunidades de estágio ou posições júnior em AI Engineering, Inteligência Artificial aplicada, IA Generativa e Desenvolvimento Backend Python, nas modalidades remota ou híbrida. Estou aberto a conexões, desafios técnicos e projetos que utilizem Inteligência Artificial para resolver problemas reais.\n\nGitHub: https://github.com/josiasdev\nPortfólio: https://josias-batista-portfolio.vercel.app',
-    'about.bento.backend': 'Backend & APIs',
-    'about.bento.backend_desc': 'Arquiteturas escaláveis com Java, Spring Boot, Node.js e NestJS.',
+    'about.bento.backend': 'AI Engineering & RAG',
+    'about.bento.backend_desc': 'Agentes de IA, arquiteturas RAG, integração de LLMs, LangChain, Ollama, embeddings e prompt engineering.',
     'about.bento.web3': 'Web3 & Blockchain',
-    'about.bento.web3_desc': 'Smart Contracts (Solidity/EVM), primitivas DeFi e Oráculos.',
-    'about.bento.frontend': 'Frontend Moderno',
-    'about.bento.frontend_desc': 'Interfaces interativas com React, Next.js e TypeScript.',
-    'about.bento.database': 'Dados & Arquitetura',
-    'about.bento.database_desc': 'PostgreSQL, Prisma ORM, modelagem de dados e pipelines CI/CD.',
+    'about.bento.web3_desc': 'Smart Contracts (Solidity/EVM e Rust/Soroban), oráculos e rastreabilidade on-chain.',
+    'about.bento.frontend': 'Full Stack & Arquitetura',
+    'about.bento.frontend_desc': 'Node.js, NestJS, Java/Spring Boot, React, Next.js, TypeScript, Clean Architecture e CI/CD.',
+    'about.bento.database': 'Backend Python & Dados',
+    'about.bento.database_desc': 'APIs escaláveis com Python, FastAPI, SQL, PostgreSQL, ChromaDB e conteinerização com Docker.',
 
     // GitHub Stats
     'github.title': 'Atividade no GitHub',
@@ -420,6 +421,7 @@ const translations = {
     'projects.showLess': 'Mostrar Apenas Destaques',
 
     'projects.filters.all': 'Todos',
+    'projects.filters.ai': 'IA & RAG',
     'projects.filters.fullstack': 'Full Stack',
     'projects.filters.backend': 'Back-End',
     'projects.filters.web3': 'Web3',
@@ -435,7 +437,7 @@ const translations = {
     'projects.elociv.desc': 'Solução descentralizada Web3 criada para o UNICEF Youth Challenge 2026 para ancoragem de Credenciais Verificáveis W3C do engajamento cívico jovem em Smart Contracts Soroban (Stellar), carteira cívica portátil e mapeamento de ODS.',
 
     'projects.tutorcrypto.title': 'Agente de IA: Tutor Web3 & Blockchain',
-    'projects.tutorcrypto.desc': 'Agente de Inteligência Artificial para tutoria educacional adaptativa em Web3, DeFi e Blockchain utilizando RAG com LLMs locais (Llama 3.1 & Ollama) e FastAPI/Streamlit. Fruto da pesquisa de TCC na UFC.',
+    'projects.tutorcrypto.desc': 'Agente de Inteligência Artificial para tutoria educacional adaptativa utilizando RAG, embeddings e LLMs locais. Desenvolvido com Python, FastAPI, LangChain, ChromaDB, Ollama e Streamlit para o TCC na UFC.',
 
     'projects.relatorioaniversariantes.title': 'Relatório de Aniversariantes Automatizado',
     'projects.relatorioaniversariantes.desc': 'Ferramenta de automação e Web Scraping em Java 17 e Spring Boot (Selenium Headless e OpenPDF) para extração de dados de ERP de gestão de membros e geração/disparo automático de relatórios em PDF via WhatsApp API.',
@@ -605,8 +607,8 @@ const translations = {
     'nav.certifications': 'Certificaciones',
     'nav.languages': 'Idiomas',
     // SEO
-    'seo.title': 'Josias Batista | Desarrollador Blockchain y Contratos Inteligentes',
-    'seo.description': 'Portafolio de Josias Batista - Desarrollador Blockchain y Contratos Inteligentes especializado en Solidity, Rust, Smart Contracts, Stellar (Soroban), Ethereum (EVM), Foundry, TypeScript y DeFi.',
+    'seo.title': 'Josias Batista | AI Engineer & Backend Python | RAG, Agentes de IA & Web3',
+    'seo.description': 'Portafolio de Josias Batista - Estudiante de Ingeniería de Software (UFC) enfocado en AI Engineering, Arquitectura de IA, RAG, Agentes de IA, LLMs, Python, FastAPI, LangChain, Docker y SQL, con sólida experiencia en Backend y Web3.',
 
     // Hero
     'hero.roleBadge': 'Desarrollador Residente Web 3.0 en iRede',
@@ -623,14 +625,14 @@ const translations = {
     // About
     'about.title': 'Sobre mí',
     'about.summary': 'Desarrollo soluciones de Inteligencia Artificial aplicada y Backend, con enfoque en agentes de IA, arquitecturas RAG (Retrieval-Augmented Generation), integración de LLMs y automatización de procesos utilizando Python, FastAPI y LangChain.\n\nMi interés se centra en la intersección entre la Ingeniería de Software y la Inteligencia Artificial, especialmente en la construcción de aplicaciones confiables, escalables e integradas a sistemas de negocio.\n\nSoy estudiante de Ingeniería de Software en la Universidad Federal de Ceará (UFC – Campus Quixadá), con graduación prevista para diciembre de 2027. Cuento con experiencia profesional en desarrollo Full Stack, participando en proyectos en los sectores de tecnología financiera, educación y Web 3.0.\n\nExperiencias y Logros:\n- Tutor Crypto AI | Inteligencia Artificial y RAG: Desarrollo de un agente educativo personalizado para mi proyecto de fin de grado en la UFC, utilizando Python, FastAPI, LangChain, ChromaDB, Ollama y Streamlit. El proyecto explora recuperación semántica, embeddings, ingeniería de prompts y generación de respuestas fundamentadas en documentos.\n- Instituto iRede | Residencia en Desarrollo Web 3.0: Seleccionado en el 8.º puesto nacional, con una calificación de 9,08/10. Desarrollo de contratos inteligentes en Solidity, integración con APIs y oráculos, con enfoque en trazabilidad y automatización de procesos.\n- CoinConut | Blockchain y Sostenibilidad: 1.º puesto en Corredores Digitais Bora Criar 2026 y calificación de 9,5 en el Hackathon Web3 RESTIC 29, con una solución de trazabilidad para logística inversa.\n- SwitchPay e iDEEDUTEC | Desarrollo Full Stack: Desarrollo de APIs REST, sistemas financieros y plataformas educativas, trabajando con reglas de negocio, bases de datos relacionales e integración entre sistemas.\n\nCompetencias Técnicas:\n- Inteligencia Artificial: AI Engineering, AI Architecture, IA Generativa, RAG, Agentes de IA, LLMs, LangChain, Ollama, Embeddings y Prompt Engineering.\n- Backend: Python, FastAPI, TypeScript, Node.js, NestJS y APIs REST.\n- Datos: SQL, PostgreSQL, MySQL, MongoDB y ChromaDB.\n- Ingeniería de Software: Docker, Git, CI/CD, Clean Architecture, SOLID y pruebas automatizadas.\n\nOportunidades:\nBusco oportunidades de prácticas o posiciones júnior en AI Engineering, Inteligencia Artificial aplicada, IA Generativa y Desarrollo Backend con Python, en modalidad remota o híbrida. Estoy abierto a conexiones, desafíos técnicos y proyectos que utilicen la Inteligencia Artificial para resolver problemas reales.\n\nGitHub: https://github.com/josiasdev\nPortafolio: https://josias-batista-portfolio.vercel.app',
-    'about.bento.backend': 'Backend & APIs',
-    'about.bento.backend_desc': 'Arquitecturas escalables con Java, Spring Boot, Node.js y NestJS.',
+    'about.bento.backend': 'AI Engineering & RAG',
+    'about.bento.backend_desc': 'Agentes de IA, arquitecturas RAG, integración de LLMs, LangChain, Ollama, embeddings y prompt engineering.',
     'about.bento.web3': 'Web3 & Blockchain',
-    'about.bento.web3_desc': 'Smart Contracts (Solidity/EVM), primitivas DeFi y Oráculos.',
-    'about.bento.frontend': 'Frontend Moderno',
-    'about.bento.frontend_desc': 'Interfaces interactivas con React, Next.js y TypeScript.',
-    'about.bento.database': 'Datos y Arquitectura',
-    'about.bento.database_desc': 'PostgreSQL, Prisma ORM, modelado de datos y pipelines CI/CD.',
+    'about.bento.web3_desc': 'Smart Contracts (Solidity/EVM y Rust/Soroban), oráculos y trazabilidad on-chain.',
+    'about.bento.frontend': 'Full Stack & Arquitectura',
+    'about.bento.frontend_desc': 'Node.js, NestJS, Java/Spring Boot, React, Next.js, TypeScript, Clean Architecture y CI/CD.',
+    'about.bento.database': 'Backend Python & Datos',
+    'about.bento.database_desc': 'APIs escalables con Python, FastAPI, SQL, PostgreSQL, ChromaDB y contenerización con Docker.',
 
     // GitHub Stats
     'github.title': 'Actividad en GitHub',
@@ -711,6 +713,7 @@ const translations = {
     'projects.showLess': 'Mostrar Solo Destacados',
 
     'projects.filters.all': 'Todos',
+    'projects.filters.ai': 'IA & RAG',
     'projects.filters.fullstack': 'Full Stack',
     'projects.filters.backend': 'Back-End',
     'projects.filters.web3': 'Web3',
@@ -726,7 +729,7 @@ const translations = {
     'projects.elociv.desc': 'Plataforma Web3 para el UNICEF Youth Challenge 2026 que ancla Credenciales Verificables W3C del compromiso cívico juvenil en contratos inteligentes Soroban (Stellar).',
 
     'projects.tutorcrypto.title': 'Agente de IA: Tutor Web3 & Blockchain',
-    'projects.tutorcrypto.desc': 'Agente de Inteligencia Artificial para tutoría educativa adaptativa en Web3, DeFi y Blockchain mediante RAG con LLMs locales (Llama 3.1 y Ollama) para privacidad total. Proyecto de tesis en UFC.',
+    'projects.tutorcrypto.desc': 'Agente de Inteligencia Artificial para tutoría educativa adaptativa mediante RAG, embeddings y LLMs locales. Desarrollado con Python, FastAPI, LangChain, ChromaDB, Ollama y Streamlit para mi proyecto de fin de grado en la UFC.',
 
     'projects.relatorioaniversariantes.title': 'Reportes de Cumpleaños Automatizados',
     'projects.relatorioaniversariantes.desc': 'Herramienta de automatización y Web Scraping en Java 17 y Spring Boot (Selenium Headless y OpenPDF) para extracción de datos de ERP y generación/envío de reportes PDF por WhatsApp.',

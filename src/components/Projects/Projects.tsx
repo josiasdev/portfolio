@@ -136,7 +136,7 @@ const Projects = () => {
       description: t('projects.tutorcrypto.desc'),
       github: "https://github.com/josiasdev/tutor-crypto-ai",
       demo: null,
-      tags: ['AI / RAG', 'Python', 'FastAPI', 'Streamlit', 'LangChain', 'Ollama']
+      tags: ['AI / RAG', 'Python', 'FastAPI', 'LangChain', 'ChromaDB', 'Ollama', 'Streamlit']
     },
     {
       title: t('projects.relatorioaniversariantes.title'),
@@ -241,10 +241,11 @@ const Projects = () => {
 
   const categories = [
     { id: 'All', label: t('projects.filters.all') },
-    { id: 'Web3', label: t('projects.filters.web3') },
-    { id: 'Backend', label: t('projects.filters.backend') },
-    { id: 'Java', label: t('projects.filters.java') },
+    { id: 'AI', label: t('projects.filters.ai') },
     { id: 'Python', label: t('projects.filters.python') },
+    { id: 'Backend', label: t('projects.filters.backend') },
+    { id: 'Web3', label: t('projects.filters.web3') },
+    { id: 'Java', label: t('projects.filters.java') },
     { id: 'Rust', label: t('projects.filters.rust') },
     { id: '.NET', label: t('projects.filters.dotnet') },
   ];

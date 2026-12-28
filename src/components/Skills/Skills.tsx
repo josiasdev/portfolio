@@ -14,17 +14,41 @@ const Skills = () => {
     {
       title: t('skills.ai'),
       icon: Brain,
-      skills: ['AI Engineering', 'AI Architecture', 'Generative AI', 'RAG', 'AI Agents', 'LLMs', 'LangChain', 'Ollama', 'Embeddings', 'Prompt Engineering', 'Python', 'FastAPI', 'APIs REST'],
+      skills: [
+        'AI Engineering',
+        'AI Architecture',
+        'Generative AI',
+        'RAG',
+        'AI Agents',
+        'LLMs',
+        'LangChain',
+        'Ollama',
+        'Embeddings',
+        'Prompt Engineering',
+        'Streamlit',
+      ],
     },
     {
       title: t('skills.backend'),
       icon: Code2,
-      skills: ['Node.js', 'NestJS', 'TypeScript', 'Java', 'Spring Boot', 'Rust', 'Axum', 'Microsserviços'],
+      skills: [
+        'Python',
+        'FastAPI',
+        'APIs REST',
+        'TypeScript',
+        'Node.js',
+        'NestJS',
+        'Java',
+        'Spring Boot',
+        'Rust',
+        'Axum',
+        'Microsserviços',
+      ],
     },
     {
       title: t('skills.databases'),
       icon: Database,
-      skills: ['SQL', 'PostgreSQL', 'MySQL', 'MongoDB', 'ChromaDB'],
+      skills: ['SQL', 'PostgreSQL', 'MySQL', 'MongoDB', 'ChromaDB', 'Prisma ORM'],
     },
     {
       title: t('skills.devops'),
@@ -34,12 +58,26 @@ const Skills = () => {
     {
       title: t('skills.web3'),
       icon: Blocks,
-      skills: ['Solidity', 'Foundry', 'Rust', 'Smart Contracts', 'Stellar (Soroban)', 'Ethereum (EVM)', 'Web3'],
+      skills: [
+        'Solidity',
+        'Foundry',
+        'Smart Contracts',
+        'Stellar (Soroban)',
+        'Ethereum (EVM)',
+        'ERC-20 / ERC-721 / ERC-1155',
+        'Oráculos',
+      ],
     },
     {
       title: t('skills.additional'),
       icon: Wrench,
-      skills: ['Clean Architecture', 'SOLID', 'Testes/QA', 'Debugging', 'Metodologias Ágeis (Scrum, Kanban)'],
+      skills: [
+        'Clean Architecture',
+        'SOLID',
+        'Testes/QA',
+        'Debugging',
+        'Scrum / Kanban',
+      ],
     },
   ];
 
